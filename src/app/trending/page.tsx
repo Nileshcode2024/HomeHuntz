@@ -5,6 +5,8 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ProjectCard } from "@/components/ProjectCard";
 import { SponsoredBanner } from "@/components/SponsoredBanner";
 
+export const revalidate = 300;
+
 export const metadata = buildPageMetadata({
   title: "Trending Residential Projects in Pune | HomeHuntz",
   description:

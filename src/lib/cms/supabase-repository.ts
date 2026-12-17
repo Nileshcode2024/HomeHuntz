@@ -196,105 +196,81 @@ const LOCALITY_SELECT_COLUMNS =
  * Falls back cleanly to LocalProjectRepository when Supabase env vars are missing
  * or if the remote Postgres endpoint is unreachable during local/offline builds.
  */
+const CMS_CACHE_TTL_MS = 5 * 60 * 1000;
+
+let projectsCache: {
+  expiresAt: number;
+  promise: Promise<Project[]>;
+} | null = null;
+let lastGoodProjects: Project[] | null = null;
+
+let localitiesCache: {
+  expiresAt: number;
+  promise: Promise<Locality[]>;
+} | null = null;
+let lastGoodLocalities: Locality[] | null = null;
+
 export class SupabaseProjectRepository implements ProjectRepository {
   private readonly fallback = new LocalProjectRepository();
 
   async getAllProjects(): Promise<Project[]> {
-    const supabase = getSupabasePublicClient();
-    if (!supabase) {
-      return this.fallback.getAllProjects();
+    const now = Date.now();
+    if (projectsCache && projectsCache.expiresAt > now) {
+      return projectsCache.promise;
     }
 
-    try {
-      const [{ data, error }, driveMap] = await Promise.all([
-        supabase
-          .from("projects")
-          .select(PROJECT_SELECT_COLUMNS)
-          .order("launch_date_iso", { ascending: false }),
-        fetchDriveFolderImagesByProject(),
-      ]);
-
-      if (error || !data || data.length === 0) {
-        if (error) {
-          console.warn(
-            "Supabase getAllProjects fallback to local JSON:",
-            error.message
-          );
-        }
+    const promise = (async () => {
+      const supabase = getSupabasePublicClient();
+      if (!supabase) {
         return this.fallback.getAllProjects();
       }
 
-      return (data as unknown as ProjectRow[]).map((row) =>
-        mapProjectRow(row, driveMap)
-      );
-    } catch (err) {
-      console.warn("Supabase getAllProjects exception fallback:", err);
-      return this.fallback.getAllProjects();
-    }
+      try {
+        const [{ data, error }, driveMap] = await Promise.all([
+          supabase
+            .from("projects")
+            .select(PROJECT_SELECT_COLUMNS)
+            .order("launch_date_iso", { ascending: false }),
+          fetchDriveFolderImagesByProject(),
+        ]);
+
+        if (error || !data || data.length === 0) {
+          if (error) {
+            console.warn(
+              "Supabase getAllProjects fallback to local JSON:",
+              error.message
+            );
+          }
+          return lastGoodProjects ?? this.fallback.getAllProjects();
+        }
+
+        const mapped = (data as unknown as ProjectRow[]).map((row) =>
+          mapProjectRow(row, driveMap)
+        );
+        lastGoodProjects = mapped;
+        return mapped;
+      } catch (err) {
+        console.warn("Supabase getAllProjects exception fallback:", err);
+        return lastGoodProjects ?? this.fallback.getAllProjects();
+      }
+    })();
+
+    projectsCache = {
+      expiresAt: now + CMS_CACHE_TTL_MS,
+      promise,
+    };
+
+    return promise;
   }
 
   async getProjectBySlug(slug: string): Promise<Project | null> {
-    const supabase = getSupabasePublicClient();
-    if (!supabase) {
-      return this.fallback.getProjectBySlug(slug);
-    }
-
-    try {
-      const [{ data, error }, driveMap] = await Promise.all([
-        supabase
-          .from("projects")
-          .select(PROJECT_SELECT_COLUMNS)
-          .eq("slug", slug)
-          .maybeSingle(),
-        fetchDriveFolderImagesByProject(),
-      ]);
-
-      if (error) {
-        console.warn(
-          "Supabase getProjectBySlug fallback to local JSON:",
-          error.message
-        );
-        return this.fallback.getProjectBySlug(slug);
-      }
-
-      return data ? mapProjectRow(data as unknown as ProjectRow, driveMap) : null;
-    } catch (err) {
-      console.warn("Supabase getProjectBySlug exception fallback:", err);
-      return this.fallback.getProjectBySlug(slug);
-    }
+    const projects = await this.getAllProjects();
+    return projects.find((p) => p.slug === slug) ?? null;
   }
 
   async getProjectsByLocality(localitySlug: string): Promise<Project[]> {
-    const supabase = getSupabasePublicClient();
-    if (!supabase) {
-      return this.fallback.getProjectsByLocality(localitySlug);
-    }
-
-    try {
-      const [{ data, error }, driveMap] = await Promise.all([
-        supabase
-          .from("projects")
-          .select(PROJECT_SELECT_COLUMNS)
-          .eq("locality_slug", localitySlug)
-          .order("launch_date_iso", { ascending: false }),
-        fetchDriveFolderImagesByProject(),
-      ]);
-
-      if (error) {
-        console.warn(
-          "Supabase getProjectsByLocality fallback to local JSON:",
-          error.message
-        );
-        return this.fallback.getProjectsByLocality(localitySlug);
-      }
-
-      return ((data ?? []) as unknown as ProjectRow[]).map((row) =>
-        mapProjectRow(row, driveMap)
-      );
-    } catch (err) {
-      console.warn("Supabase getProjectsByLocality exception fallback:", err);
-      return this.fallback.getProjectsByLocality(localitySlug);
-    }
+    const projects = await this.getAllProjects();
+    return projects.filter((p) => p.localitySlug === localitySlug);
   }
 
   async getRelatedProjects(
@@ -314,59 +290,52 @@ export class SupabaseProjectRepository implements ProjectRepository {
   }
 
   async getAllLocalities(): Promise<Locality[]> {
-    const supabase = getSupabasePublicClient();
-    if (!supabase) {
-      return this.fallback.getAllLocalities();
+    const now = Date.now();
+    if (localitiesCache && localitiesCache.expiresAt > now) {
+      return localitiesCache.promise;
     }
 
-    try {
-      const { data, error } = await supabase
-        .from("localities")
-        .select(LOCALITY_SELECT_COLUMNS)
-        .order("id", { ascending: true });
-
-      if (error || !data || data.length === 0) {
-        if (error) {
-          console.warn(
-            "Supabase getAllLocalities fallback to local JSON:",
-            error.message
-          );
-        }
+    const promise = (async () => {
+      const supabase = getSupabasePublicClient();
+      if (!supabase) {
         return this.fallback.getAllLocalities();
       }
 
-      return (data as unknown as LocalityRow[]).map(mapLocalityRow);
-    } catch (err) {
-      console.warn("Supabase getAllLocalities exception fallback:", err);
-      return this.fallback.getAllLocalities();
-    }
+      try {
+        const { data, error } = await supabase
+          .from("localities")
+          .select(LOCALITY_SELECT_COLUMNS)
+          .order("id", { ascending: true });
+
+        if (error || !data || data.length === 0) {
+          if (error) {
+            console.warn(
+              "Supabase getAllLocalities fallback to local JSON:",
+              error.message
+            );
+          }
+          return lastGoodLocalities ?? this.fallback.getAllLocalities();
+        }
+
+        const mapped = (data as unknown as LocalityRow[]).map(mapLocalityRow);
+        lastGoodLocalities = mapped;
+        return mapped;
+      } catch (err) {
+        console.warn("Supabase getAllLocalities exception fallback:", err);
+        return lastGoodLocalities ?? this.fallback.getAllLocalities();
+      }
+    })();
+
+    localitiesCache = {
+      expiresAt: now + CMS_CACHE_TTL_MS,
+      promise,
+    };
+
+    return promise;
   }
 
   async getLocalityBySlug(slug: string): Promise<Locality | null> {
-    const supabase = getSupabasePublicClient();
-    if (!supabase) {
-      return this.fallback.getLocalityBySlug(slug);
-    }
-
-    try {
-      const { data, error } = await supabase
-        .from("localities")
-        .select(LOCALITY_SELECT_COLUMNS)
-        .eq("slug", slug)
-        .maybeSingle();
-
-      if (error) {
-        console.warn(
-          "Supabase getLocalityBySlug fallback to local JSON:",
-          error.message
-        );
-        return this.fallback.getLocalityBySlug(slug);
-      }
-
-      return data ? mapLocalityRow(data as unknown as LocalityRow) : null;
-    } catch (err) {
-      console.warn("Supabase getLocalityBySlug exception fallback:", err);
-      return this.fallback.getLocalityBySlug(slug);
-    }
+    const localities = await this.getAllLocalities();
+    return localities.find((l) => l.slug === slug) ?? null;
   }
 }

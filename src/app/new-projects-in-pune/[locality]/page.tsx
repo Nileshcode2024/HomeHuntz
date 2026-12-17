@@ -10,6 +10,8 @@ import { FaqSection } from "@/components/FaqSection";
 import { JsonLd } from "@/components/JsonLd";
 import { EnquiryTriggerButton } from "@/components/EnquiryTriggerButton";
 
+export const revalidate = 300;
+
 export async function generateStaticParams() {
   const localities = await cmsClient.getAllLocalities();
   return localities.map((loc) => ({ locality: loc.slug }));

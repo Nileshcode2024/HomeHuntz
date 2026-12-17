@@ -7,6 +7,8 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ProjectCard } from "@/components/ProjectCard";
 import { EnquiryTriggerButton } from "@/components/EnquiryTriggerButton";
 
+export const revalidate = 300;
+
 export async function generateStaticParams() {
   const projects = await cmsClient.getAllProjects();
   return buildBuilderProfiles(projects).map((b) => ({ slug: b.slug }));

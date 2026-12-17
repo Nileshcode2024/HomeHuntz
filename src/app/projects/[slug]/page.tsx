@@ -38,7 +38,7 @@ import { ProjectStickyNavBar } from "@/components/ProjectStickyNavBar";
 import { JsonLd } from "@/components/JsonLd";
 import type { AmenityCategory, LandmarkDistance } from "@/lib/cms/types";
 
-export const revalidate = 60;
+export const revalidate = 300;
 
 export async function generateStaticParams() {
   const projects = await cmsClient.getAllProjects();

@@ -5,6 +5,8 @@ import { buildBuilderProfiles } from "@/lib/builders";
 import { buildPageMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 
+export const revalidate = 300;
+
 export const metadata = buildPageMetadata({
   title: "Top Real Estate Builders & Developers in Pune | HomeHuntz",
   description:

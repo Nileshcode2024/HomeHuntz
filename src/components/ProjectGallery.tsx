@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState, type TouchEvent } from "react
 import Image from "next/image";
 import { ChevronLeft, ChevronRight, Expand, X } from "lucide-react";
 import type { ProjectImage } from "@/lib/cms/types";
+import { driveAwareImageLoader } from "@/lib/image-loader";
 
 export function ProjectGallery({
   images,
@@ -85,6 +86,7 @@ export function ProjectGallery({
         onTouchEnd={handleTouchEnd}
       >
         <Image
+          loader={driveAwareImageLoader}
           src={activeImage.src}
           alt={activeImage.alt}
           fill
@@ -167,6 +169,7 @@ export function ProjectGallery({
                 }`}
               >
                 <Image
+                  loader={driveAwareImageLoader}
                   src={img.src}
                   alt={img.alt}
                   fill
@@ -215,6 +218,7 @@ export function ProjectGallery({
 
           <div className="relative aspect-[16/10] w-full max-w-5xl overflow-hidden rounded-2xl bg-slate-900">
             <Image
+              loader={driveAwareImageLoader}
               src={activeImage.src}
               alt={activeImage.alt}
               fill

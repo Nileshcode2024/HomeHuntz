@@ -18,6 +18,8 @@ import { FaqSection } from "@/components/FaqSection";
 import { SponsoredBanner } from "@/components/SponsoredBanner";
 import type { FaqItem } from "@/lib/cms/types";
 
+export const revalidate = 300;
+
 export const metadata = buildPageMetadata({
   title:
     "HomeHuntz | Find a Home That Feels Right — Pune Residential Projects",

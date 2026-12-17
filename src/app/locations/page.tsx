@@ -4,6 +4,8 @@ import { cmsClient } from "@/lib/cms";
 import { buildPageMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 
+export const revalidate = 300;
+
 export const metadata = buildPageMetadata({
   title: "Pune Real Estate Locations | Compare Localities | HomeHuntz",
   description:

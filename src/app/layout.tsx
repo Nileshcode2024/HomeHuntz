@@ -65,6 +65,13 @@ export default async function RootLayout({
       className={`${inter.variable} ${manrope.variable}`}
       suppressHydrationWarning
     >
+      <head>
+        <link
+          rel="preconnect"
+          href="https://lh3.googleusercontent.com"
+          crossOrigin="anonymous"
+        />
+      </head>
       <body className="flex min-h-screen flex-col bg-[var(--color-white)] text-[var(--color-text)]">
         <JsonLd data={globalSchemas} />
         <ThemeProvider>

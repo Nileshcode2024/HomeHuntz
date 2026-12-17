@@ -6,6 +6,8 @@ import { ListingsExplorer } from "@/components/ListingsExplorer";
 import { JsonLd } from "@/components/JsonLd";
 import { SITE_CONFIG } from "@/lib/config";
 
+export const revalidate = 300;
+
 export const metadata = buildPageMetadata({
   title:
     "New Launch Projects in Pune | Filter 1, 2, 3 & 4 BHK Flats | HomeHuntz",

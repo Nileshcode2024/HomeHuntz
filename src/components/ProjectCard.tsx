@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import type { Project } from "@/lib/cms/types";
 import { getBhkSummary } from "@/lib/format";
+import { driveAwareImageLoader } from "@/lib/image-loader";
 import { useEnquiry } from "./EnquiryContext";
 
 export function ProjectCard({
@@ -61,6 +62,7 @@ export function ProjectCard({
       >
         {hero && (
           <Image
+            loader={driveAwareImageLoader}
             src={hero.src}
             alt={hero.alt}
             fill
