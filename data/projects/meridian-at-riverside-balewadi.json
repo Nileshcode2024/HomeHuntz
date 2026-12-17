@@ -1,0 +1,213 @@
+{
+  "slug": "meridian-at-riverside-balewadi",
+  "isDummySample": false,
+  "name": "Meridian at Riverside Balewadi",
+  "builder": "Meridian Properties Pune",
+  "locality": "Balewadi",
+  "localitySlug": "balewadi",
+  "microLocation": "Balewadi, Pune West",
+  "city": "Pune",
+  "startingPriceLakhs": 120,
+  "startingPriceDisplay": "₹1.20 Cr*",
+  "usp": "Strategically placed alongside the riverside with a 24m road",
+  "badge": "New Launch",
+  "status": "New Launch",
+  "launchDate": "2026",
+  "launchDateISO": "2026-09-04",
+  "possessionDate": "Jun 2029",
+  "possessionYear": 2029,
+  "rera": {
+    "number": "Verify on MahaRERA",
+    "portalUrl": "https://maharera.maharashtra.gov.in/",
+    "validTill": "Jun 2029",
+    "status": "RERA Approved — Verify certificate ID on MahaRERA"
+  },
+  "totalLandArea": "1.75-Acre Amenity Zone",
+  "totalTowers": "Multi-Tower High-Rise",
+  "totalUnits": 0,
+  "floors": "High-Rise Residential Towers",
+  "lastUpdated": "2026-12-07",
+  "geoSummary": "Meridian at Riverside Balewadi by Meridian Properties Pune is a listed as RERA-approved (verify exact certificate on MahaRERA) new-launch residential project in Balewadi, Pune West. It offers 2, 3 & 4 BHK apartments (835 – 1,740 sq.ft) priced between ₹1.2 Cr – ₹3.05 Cr, with possession scheduled for Jun 2029.",
+  "overview": [
+    "Meridian at Riverside Balewadi is an active new-launch residential development in Balewadi, Pune West by Meridian Properties Pune, offering thoughtfully designed 2, 3 & 4 BHK apartments priced from ₹1.20 Cr*.",
+    "Highlights include: Strategically placed alongside the riverside with a 24m road; Residential units oriented North–South for sunlight and views; Lifestyle amenities for all age groups across 1.75 acres. Buyers can verify official phase approvals on the MahaRERA portal and request current cost sheets and floor plans directly through HomeHuntz."
+  ],
+  "highlights": [
+    "Strategically placed alongside the riverside with a 24m road",
+    "Residential units oriented North–South for sunlight and views",
+    "Lifestyle amenities for all age groups across 1.75 acres"
+  ],
+  "configurations": [
+    {
+      "bhkType": "2 BHK Apartment",
+      "bhkCount": 2,
+      "carpetAreaSqFt": "835 – 1,740 sq.ft",
+      "priceMinLakhs": 120,
+      "priceMaxLakhs": 178.58,
+      "priceDisplay": "₹1.2 Cr – ₹1.79 Cr*"
+    },
+    {
+      "bhkType": "3 BHK Apartment",
+      "bhkCount": 3,
+      "carpetAreaSqFt": "835 – 1,740 sq.ft",
+      "priceMinLakhs": 181.67,
+      "priceMaxLakhs": 237.17,
+      "priceDisplay": "₹1.82 Cr – ₹2.37 Cr*"
+    },
+    {
+      "bhkType": "4 BHK Apartment",
+      "bhkCount": 4,
+      "carpetAreaSqFt": "835 – 1,740 sq.ft",
+      "priceMinLakhs": 243.33,
+      "priceMaxLakhs": 305,
+      "priceDisplay": "₹2.43 Cr – ₹3.05 Cr*"
+    }
+  ],
+  "amenities": [
+    {
+      "category": "Sports",
+      "items": [
+        "Multi-purpose Court",
+        "Jogging Track",
+        "Outdoor Play Zone"
+      ]
+    },
+    {
+      "category": "Wellness",
+      "items": [
+        "Swimming Pool",
+        "Gymnasium",
+        "Yoga & Meditation Area"
+      ]
+    },
+    {
+      "category": "Kids",
+      "items": [
+        "Children's Play Area",
+        "Kids Pool",
+        "Indoor Games Room"
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        "24x7 Security",
+        "CCTV Surveillance",
+        "Access Controlled Lobbies"
+      ]
+    },
+    {
+      "category": "Green/Eco",
+      "items": [
+        "Landscaped Open Greens",
+        "Rainwater Harvesting",
+        "Solar Common Lighting"
+      ]
+    },
+    {
+      "category": "Clubhouse",
+      "items": [
+        "Resident Clubhouse",
+        "Multipurpose Lounge",
+        "Co-Working / Social Spaces"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/projects/meridian-riverside-exterior.webp",
+      "alt": "Meridian at Riverside Balewadi Balewadi Pune residential towers exterior perspective",
+      "caption": "Meridian at Riverside Balewadi — Balewadi, Pune West",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/meridian-riverside-clubhouse.webp",
+      "alt": "Meridian at Riverside Balewadi Balewadi clubhouse and swimming pool deck",
+      "caption": "Clubhouse & leisure amenities at Meridian at Riverside Balewadi",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/meridian-riverside-interior.webp",
+      "alt": "Meridian at Riverside Balewadi Balewadi 2, 3 & 4 BHK apartment living space",
+      "caption": "2, 3 & 4 BHK living & balcony layout",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/meridian-riverside-podium.webp",
+      "alt": "Meridian at Riverside Balewadi Balewadi landscaped greens and open podium",
+      "caption": "Open landscaped greens at Meridian at Riverside Balewadi",
+      "width": 1200,
+      "height": 800
+    }
+  ],
+  "location": {
+    "lat": 18.5752,
+    "lng": 73.7712,
+    "address": "Meridian at Riverside Balewadi, Balewadi, Pune West, Pune, Maharashtra",
+    "googleMapsQuery": "Meridian+at+Riverside+Balewadi+Balewadi+Pune+Maharashtra",
+    "nearbyLandmarks": [
+      {
+        "category": "IT Park",
+        "name": "Balewadi High Street Commercial Hub",
+        "distance": "1.4 km",
+        "driveTime": "4 mins"
+      },
+      {
+        "category": "Metro",
+        "name": "Balewadi Phata Metro Line 3 Station",
+        "distance": "1.6 km",
+        "driveTime": "5 mins"
+      },
+      {
+        "category": "Hospital",
+        "name": "Jupiter Hospital, Baner",
+        "distance": "2.5 km",
+        "driveTime": "7 mins"
+      },
+      {
+        "category": "School",
+        "name": "MITCON / The Orchid School",
+        "distance": "2.1 km",
+        "driveTime": "6 mins"
+      },
+      {
+        "category": "Highway/Mall",
+        "name": "Phoenix Mall of the Millennium, Wakad",
+        "distance": "4.5 km",
+        "driveTime": "11 mins"
+      },
+      {
+        "category": "Airport",
+        "name": "Pune International Airport, Lohegaon",
+        "distance": "21.0 km",
+        "driveTime": "45 mins"
+      }
+    ]
+  },
+  "googleMapsReviewUrl": "https://www.google.com/maps/search/?api=1&query=Meridian%20at%20Riverside%20Balewadi%20Balewadi%20Pune",
+  "faqs": [
+    {
+      "question": "What is the possession date of Meridian at Riverside Balewadi in Balewadi?",
+      "answer": "Meridian at Riverside Balewadi is a new-launch project in Balewadi with possession listed for Jun 2029."
+    },
+    {
+      "question": "Is Meridian at Riverside Balewadi RERA registered?",
+      "answer": "Meridian at Riverside Balewadi is listed as RERA-approved; buyers should verify the exact MahaRERA certificate number directly on maharera.maharashtra.gov.in or request it from the builder desk."
+    },
+    {
+      "question": "What are the flat configurations and prices at Meridian at Riverside Balewadi?",
+      "answer": "Meridian at Riverside Balewadi offers 2, 3 & 4 BHK apartments (835 – 1,740 sq.ft) priced in the range of ₹1.2 Cr – ₹3.05 Cr*."
+    },
+    {
+      "question": "Who is the developer of Meridian at Riverside Balewadi?",
+      "answer": "Meridian at Riverside Balewadi is developed by Meridian Properties Pune."
+    },
+    {
+      "question": "How can I get the brochure and floor plans for Meridian at Riverside Balewadi?",
+      "answer": "Click 'Send Enquiry' on this page (no signup required) to request the official brochure, floor plans, and latest cost sheet for Meridian at Riverside Balewadi."
+    }
+  ]
+}

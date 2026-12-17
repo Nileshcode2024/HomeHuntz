@@ -1,0 +1,205 @@
+{
+  "slug": "sukhwani-ambar-wakad",
+  "isDummySample": false,
+  "name": "Sukhwani Ambar",
+  "builder": "Sukhwani Lifespaces",
+  "locality": "Wakad",
+  "localitySlug": "wakad",
+  "microLocation": "Wakad, Pune West",
+  "city": "Pune",
+  "startingPriceLakhs": 107,
+  "startingPriceDisplay": "₹1.07 Cr*",
+  "usp": "Exclusive private access road ensuring peace and seclusion",
+  "badge": "New Launch",
+  "status": "New Launch",
+  "launchDate": "2026",
+  "launchDateISO": "2026-08-25",
+  "possessionDate": "Jun 2027",
+  "possessionYear": 2027,
+  "rera": {
+    "number": "Verify on MahaRERA",
+    "portalUrl": "https://maharera.maharashtra.gov.in/",
+    "validTill": "Jun 2027",
+    "status": "RERA Approved — Verify certificate ID on MahaRERA"
+  },
+  "totalLandArea": "Private Access Road Enclave",
+  "totalTowers": "Multi-Tower High-Rise",
+  "totalUnits": 0,
+  "floors": "High-Rise Residential Towers",
+  "lastUpdated": "2026-12-07",
+  "geoSummary": "Sukhwani Ambar by Sukhwani Lifespaces is a listed as RERA-approved (verify exact certificate on MahaRERA) new-launch residential project in Wakad, Pune West. It offers 2 & 3 BHK apartments (803 – 1,161 sq.ft) priced between ₹1.07 Cr – ₹1.54 Cr, with possession scheduled for Jun 2027.",
+  "overview": [
+    "Sukhwani Ambar is an active new-launch residential development in Wakad, Pune West by Sukhwani Lifespaces, offering thoughtfully designed 2 & 3 BHK apartments priced from ₹1.07 Cr*.",
+    "Highlights include: Exclusive private access road ensuring peace and seclusion; Ambar Vista rooftop lounge with WFH pods, BBQ deck, and cafe; Strategically located 2 minutes from WTC & Panchshil Tech Park vicinity. Buyers can verify official phase approvals on the MahaRERA portal and request current cost sheets and floor plans directly through HomeHuntz."
+  ],
+  "highlights": [
+    "Exclusive private access road ensuring peace and seclusion",
+    "Ambar Vista rooftop lounge with WFH pods, BBQ deck, and cafe",
+    "Strategically located 2 minutes from WTC & Panchshil Tech Park vicinity"
+  ],
+  "configurations": [
+    {
+      "bhkType": "2 BHK Apartment",
+      "bhkCount": 2,
+      "carpetAreaSqFt": "803 – 1,161 sq.ft",
+      "priceMinLakhs": 107,
+      "priceMaxLakhs": 129.32,
+      "priceDisplay": "₹1.07 Cr – ₹1.29 Cr*"
+    },
+    {
+      "bhkType": "3 BHK Apartment",
+      "bhkCount": 3,
+      "carpetAreaSqFt": "803 – 1,161 sq.ft",
+      "priceMinLakhs": 130.5,
+      "priceMaxLakhs": 154,
+      "priceDisplay": "₹1.3 Cr – ₹1.54 Cr*"
+    }
+  ],
+  "amenities": [
+    {
+      "category": "Sports",
+      "items": [
+        "Multi-purpose Court",
+        "Jogging Track",
+        "Outdoor Play Zone"
+      ]
+    },
+    {
+      "category": "Wellness",
+      "items": [
+        "Swimming Pool",
+        "Gymnasium",
+        "Yoga & Meditation Area"
+      ]
+    },
+    {
+      "category": "Kids",
+      "items": [
+        "Children's Play Area",
+        "Kids Pool",
+        "Indoor Games Room"
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        "24x7 Security",
+        "CCTV Surveillance",
+        "Access Controlled Lobbies"
+      ]
+    },
+    {
+      "category": "Green/Eco",
+      "items": [
+        "Landscaped Open Greens",
+        "Rainwater Harvesting",
+        "Solar Common Lighting"
+      ]
+    },
+    {
+      "category": "Clubhouse",
+      "items": [
+        "Resident Clubhouse",
+        "Multipurpose Lounge",
+        "Co-Working / Social Spaces"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/projects/sukhwani-ambar-exterior.webp",
+      "alt": "Sukhwani Ambar Wakad Pune residential towers exterior perspective",
+      "caption": "Sukhwani Ambar — Wakad, Pune West",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/sukhwani-ambar-clubhouse.webp",
+      "alt": "Sukhwani Ambar Wakad clubhouse and swimming pool deck",
+      "caption": "Clubhouse & leisure amenities at Sukhwani Ambar",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/sukhwani-ambar-interior.webp",
+      "alt": "Sukhwani Ambar Wakad 2 & 3 BHK apartment living space",
+      "caption": "2 & 3 BHK living & balcony layout",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/sukhwani-ambar-podium.webp",
+      "alt": "Sukhwani Ambar Wakad landscaped greens and open podium",
+      "caption": "Open landscaped greens at Sukhwani Ambar",
+      "width": 1200,
+      "height": 800
+    }
+  ],
+  "location": {
+    "lat": 18.5987,
+    "lng": 73.7582,
+    "address": "Sukhwani Ambar, Wakad, Pune West, Pune, Maharashtra",
+    "googleMapsQuery": "Sukhwani+Ambar+Wakad+Pune+Maharashtra",
+    "nearbyLandmarks": [
+      {
+        "category": "Highway/Mall",
+        "name": "Phoenix Mall of the Millennium",
+        "distance": "1.8 km",
+        "driveTime": "5 mins"
+      },
+      {
+        "category": "IT Park",
+        "name": "Hinjewadi Phase 1 IT Park",
+        "distance": "3.9 km",
+        "driveTime": "10 mins"
+      },
+      {
+        "category": "Metro",
+        "name": "Wakad Chowk Metro Station (Line 3)",
+        "distance": "1.7 km",
+        "driveTime": "5 mins"
+      },
+      {
+        "category": "School",
+        "name": "EuroSchool Wakad",
+        "distance": "1.4 km",
+        "driveTime": "4 mins"
+      },
+      {
+        "category": "Hospital",
+        "name": "Lifepoint / Jupiter Hospital",
+        "distance": "3.5 km",
+        "driveTime": "9 mins"
+      },
+      {
+        "category": "Airport",
+        "name": "Pune International Airport, Lohegaon",
+        "distance": "23.5 km",
+        "driveTime": "48 mins"
+      }
+    ]
+  },
+  "googleMapsReviewUrl": "https://www.google.com/maps/search/?api=1&query=Sukhwani%20Ambar%20Wakad%20Pune",
+  "faqs": [
+    {
+      "question": "What is the possession date of Sukhwani Ambar in Wakad?",
+      "answer": "Sukhwani Ambar is a new-launch project in Wakad with possession listed for Jun 2027."
+    },
+    {
+      "question": "Is Sukhwani Ambar RERA registered?",
+      "answer": "Sukhwani Ambar is listed as RERA-approved; buyers should verify the exact MahaRERA certificate number directly on maharera.maharashtra.gov.in or request it from the builder desk."
+    },
+    {
+      "question": "What are the flat configurations and prices at Sukhwani Ambar?",
+      "answer": "Sukhwani Ambar offers 2 & 3 BHK apartments (803 – 1,161 sq.ft) priced in the range of ₹1.07 Cr – ₹1.54 Cr*."
+    },
+    {
+      "question": "Who is the developer of Sukhwani Ambar?",
+      "answer": "Sukhwani Ambar is developed by Sukhwani Lifespaces."
+    },
+    {
+      "question": "How can I get the brochure and floor plans for Sukhwani Ambar?",
+      "answer": "Click 'Send Enquiry' on this page (no signup required) to request the official brochure, floor plans, and latest cost sheet for Sukhwani Ambar."
+    }
+  ]
+}

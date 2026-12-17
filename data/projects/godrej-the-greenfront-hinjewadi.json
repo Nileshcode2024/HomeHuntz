@@ -1,0 +1,213 @@
+{
+  "slug": "godrej-the-greenfront-hinjewadi",
+  "isDummySample": false,
+  "name": "Godrej The Greenfront",
+  "builder": "Godrej Properties",
+  "locality": "Hinjewadi",
+  "localitySlug": "hinjewadi",
+  "microLocation": "Hinjewadi Phase 1, Pune West",
+  "city": "Pune",
+  "startingPriceLakhs": 132,
+  "startingPriceDisplay": "₹1.32 Cr*",
+  "usp": "12+ acres of central greens and playgrounds inside the township",
+  "badge": "New Launch",
+  "status": "New Launch",
+  "launchDate": "2026",
+  "launchDateISO": "2026-10-10",
+  "possessionDate": "Dec 2030",
+  "possessionYear": 2030,
+  "rera": {
+    "number": "P52100079064",
+    "portalUrl": "https://maharera.maharashtra.gov.in/",
+    "validTill": "Dec 2030",
+    "status": "MahaRERA Registered"
+  },
+  "totalLandArea": "12+ Acres Central Greens",
+  "totalTowers": "Multi-Tower High-Rise",
+  "totalUnits": 0,
+  "floors": "High-Rise Residential Towers",
+  "lastUpdated": "2026-12-07",
+  "geoSummary": "Godrej The Greenfront by Godrej Properties is a MahaRERA registered (P52100079064) new-launch residential project in Hinjewadi Phase 1, Pune West. It offers 2, 3 & 4 BHK apartments (2, 3 & 4 BHK Homes) priced between ₹1.32 Cr – ₹3.32 Cr, with possession scheduled for Dec 2030.",
+  "overview": [
+    "Godrej The Greenfront is an active new-launch residential development in Hinjewadi Phase 1, Pune West by Godrej Properties, offering thoughtfully designed 2, 3 & 4 BHK apartments priced from ₹1.32 Cr*.",
+    "Highlights include: 12+ acres of central greens and playgrounds inside the township; Prime Hinjewadi Phase 1 address near IT campuses; Smart homes featuring digital door locks for enhanced security. Buyers can verify official phase approvals on the MahaRERA portal and request current cost sheets and floor plans directly through HomeHuntz."
+  ],
+  "highlights": [
+    "12+ acres of central greens and playgrounds inside the township",
+    "Prime Hinjewadi Phase 1 address near IT campuses",
+    "Smart homes featuring digital door locks for enhanced security"
+  ],
+  "configurations": [
+    {
+      "bhkType": "2 BHK Apartment",
+      "bhkCount": 2,
+      "carpetAreaSqFt": "2, 3 & 4 BHK Homes",
+      "priceMinLakhs": 132,
+      "priceMaxLakhs": 195.33,
+      "priceDisplay": "₹1.32 Cr – ₹1.95 Cr*"
+    },
+    {
+      "bhkType": "3 BHK Apartment",
+      "bhkCount": 3,
+      "carpetAreaSqFt": "2, 3 & 4 BHK Homes",
+      "priceMinLakhs": 198.67,
+      "priceMaxLakhs": 258.67,
+      "priceDisplay": "₹1.99 Cr – ₹2.59 Cr*"
+    },
+    {
+      "bhkType": "4 BHK Apartment",
+      "bhkCount": 4,
+      "carpetAreaSqFt": "2, 3 & 4 BHK Homes",
+      "priceMinLakhs": 265.33,
+      "priceMaxLakhs": 332,
+      "priceDisplay": "₹2.65 Cr – ₹3.32 Cr*"
+    }
+  ],
+  "amenities": [
+    {
+      "category": "Sports",
+      "items": [
+        "Multi-purpose Court",
+        "Jogging Track",
+        "Outdoor Play Zone"
+      ]
+    },
+    {
+      "category": "Wellness",
+      "items": [
+        "Swimming Pool",
+        "Gymnasium",
+        "Yoga & Meditation Area"
+      ]
+    },
+    {
+      "category": "Kids",
+      "items": [
+        "Children's Play Area",
+        "Kids Pool",
+        "Indoor Games Room"
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        "24x7 Security",
+        "CCTV Surveillance",
+        "Access Controlled Lobbies"
+      ]
+    },
+    {
+      "category": "Green/Eco",
+      "items": [
+        "Landscaped Open Greens",
+        "Rainwater Harvesting",
+        "Solar Common Lighting"
+      ]
+    },
+    {
+      "category": "Clubhouse",
+      "items": [
+        "Resident Clubhouse",
+        "Multipurpose Lounge",
+        "Co-Working / Social Spaces"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/projects/godrej-greenfront-exterior.webp",
+      "alt": "Godrej The Greenfront Hinjewadi Pune residential towers exterior perspective",
+      "caption": "Godrej The Greenfront — Hinjewadi Phase 1, Pune West",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/godrej-greenfront-clubhouse.webp",
+      "alt": "Godrej The Greenfront Hinjewadi clubhouse and swimming pool deck",
+      "caption": "Clubhouse & leisure amenities at Godrej The Greenfront",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/godrej-greenfront-interior.webp",
+      "alt": "Godrej The Greenfront Hinjewadi 2, 3 & 4 BHK apartment living space",
+      "caption": "2, 3 & 4 BHK living & balcony layout",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/godrej-greenfront-podium.webp",
+      "alt": "Godrej The Greenfront Hinjewadi landscaped greens and open podium",
+      "caption": "Open landscaped greens at Godrej The Greenfront",
+      "width": 1200,
+      "height": 800
+    }
+  ],
+  "location": {
+    "lat": 18.5913,
+    "lng": 73.7189,
+    "address": "Godrej The Greenfront, Hinjewadi Phase 1, Pune West, Pune, Maharashtra",
+    "googleMapsQuery": "Godrej+The+Greenfront+Hinjewadi+Pune+Maharashtra",
+    "nearbyLandmarks": [
+      {
+        "category": "IT Park",
+        "name": "Rajiv Gandhi Infotech Park (Hinjewadi)",
+        "distance": "1.5 km",
+        "driveTime": "5 mins"
+      },
+      {
+        "category": "Metro",
+        "name": "Hinjewadi Metro Line 3 Corridor",
+        "distance": "1.2 km",
+        "driveTime": "4 mins"
+      },
+      {
+        "category": "School",
+        "name": "Pawar Public School, Hinjewadi",
+        "distance": "2.2 km",
+        "driveTime": "7 mins"
+      },
+      {
+        "category": "Hospital",
+        "name": "Ruby Hall Clinic, Hinjewadi",
+        "distance": "3.2 km",
+        "driveTime": "9 mins"
+      },
+      {
+        "category": "Highway/Mall",
+        "name": "Xion Mall / Phoenix Mall of the Millennium",
+        "distance": "6.5 km",
+        "driveTime": "15 mins"
+      },
+      {
+        "category": "Airport",
+        "name": "Pune International Airport, Lohegaon",
+        "distance": "26.0 km",
+        "driveTime": "55 mins"
+      }
+    ]
+  },
+  "googleMapsReviewUrl": "https://www.google.com/maps/search/?api=1&query=Godrej%20The%20Greenfront%20Hinjewadi%20Pune",
+  "faqs": [
+    {
+      "question": "What is the possession date of Godrej The Greenfront in Hinjewadi?",
+      "answer": "Godrej The Greenfront is a new-launch project in Hinjewadi with possession listed for Dec 2030."
+    },
+    {
+      "question": "Is Godrej The Greenfront RERA registered?",
+      "answer": "Yes, Godrej The Greenfront carries MahaRERA registration number P52100079064. Verify exact phase certificates on maharera.maharashtra.gov.in before booking."
+    },
+    {
+      "question": "What are the flat configurations and prices at Godrej The Greenfront?",
+      "answer": "Godrej The Greenfront offers 2, 3 & 4 BHK apartments (2, 3 & 4 BHK Homes) priced in the range of ₹1.32 Cr – ₹3.32 Cr*."
+    },
+    {
+      "question": "Who is the developer of Godrej The Greenfront?",
+      "answer": "Godrej The Greenfront is developed by Godrej Properties."
+    },
+    {
+      "question": "How can I get the brochure and floor plans for Godrej The Greenfront?",
+      "answer": "Click 'Send Enquiry' on this page (no signup required) to request the official brochure, floor plans, and latest cost sheet for Godrej The Greenfront."
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "slug": "godrej-river-royale-mahalunge",
+  "isDummySample": false,
+  "name": "Godrej River Royale",
+  "builder": "Godrej Properties",
+  "locality": "Mahalunge",
+  "localitySlug": "mahalunge",
+  "microLocation": "Mahalunge, Pune West",
+  "city": "Pune",
+  "startingPriceLakhs": 292,
+  "startingPriceDisplay": "₹2.92 Cr*",
+  "usp": "Iconic 145-meter-high luxury residential towers",
+  "badge": "New Launch",
+  "status": "New Launch",
+  "launchDate": "2026",
+  "launchDateISO": "2026-09-12",
+  "possessionDate": "Mar 2029",
+  "possessionYear": 2029,
+  "rera": {
+    "number": "Verify on MahaRERA",
+    "portalUrl": "https://maharera.maharashtra.gov.in/",
+    "validTill": "Mar 2029",
+    "status": "RERA Approved — Verify certificate ID on MahaRERA"
+  },
+  "totalLandArea": "Riverfront High-Rise Parcel",
+  "totalTowers": "Multi-Tower High-Rise",
+  "totalUnits": 0,
+  "floors": "High-Rise Residential Towers",
+  "lastUpdated": "2026-12-07",
+  "geoSummary": "Godrej River Royale by Godrej Properties is a listed as RERA-approved (verify exact certificate on MahaRERA) new-launch residential project in Mahalunge, Pune West. It offers 3 & 4 BHK apartments (1,688 – 2,529 sq.ft) priced between ₹2.92 Cr – ₹4.54 Cr, with possession scheduled for Mar 2029.",
+  "overview": [
+    "Godrej River Royale is an active new-launch residential development in Mahalunge, Pune West by Godrej Properties, offering thoughtfully designed 3 & 4 BHK apartments priced from ₹2.92 Cr*.",
+    "Highlights include: Iconic 145-meter-high luxury residential towers; Massive 7.5-acre central park featuring amphitheatre and trails; Exclusive access to a membership-based riverside Boat Club. Buyers can verify official phase approvals on the MahaRERA portal and request current cost sheets and floor plans directly through HomeHuntz."
+  ],
+  "highlights": [
+    "Iconic 145-meter-high luxury residential towers",
+    "Massive 7.5-acre central park featuring amphitheatre and trails",
+    "Exclusive access to a membership-based riverside Boat Club"
+  ],
+  "configurations": [
+    {
+      "bhkType": "3 BHK Apartment",
+      "bhkCount": 3,
+      "carpetAreaSqFt": "1,688 – 2,529 sq.ft",
+      "priceMinLakhs": 292,
+      "priceMaxLakhs": 368.95,
+      "priceDisplay": "₹2.92 Cr – ₹3.69 Cr*"
+    },
+    {
+      "bhkType": "4 BHK Apartment",
+      "bhkCount": 4,
+      "carpetAreaSqFt": "1,688 – 2,529 sq.ft",
+      "priceMinLakhs": 373,
+      "priceMaxLakhs": 454,
+      "priceDisplay": "₹3.73 Cr – ₹4.54 Cr*"
+    }
+  ],
+  "amenities": [
+    {
+      "category": "Sports",
+      "items": [
+        "Multi-purpose Court",
+        "Jogging Track",
+        "Outdoor Play Zone"
+      ]
+    },
+    {
+      "category": "Wellness",
+      "items": [
+        "Swimming Pool",
+        "Gymnasium",
+        "Yoga & Meditation Area"
+      ]
+    },
+    {
+      "category": "Kids",
+      "items": [
+        "Children's Play Area",
+        "Kids Pool",
+        "Indoor Games Room"
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        "24x7 Security",
+        "CCTV Surveillance",
+        "Access Controlled Lobbies"
+      ]
+    },
+    {
+      "category": "Green/Eco",
+      "items": [
+        "Landscaped Open Greens",
+        "Rainwater Harvesting",
+        "Solar Common Lighting"
+      ]
+    },
+    {
+      "category": "Clubhouse",
+      "items": [
+        "Resident Clubhouse",
+        "Multipurpose Lounge",
+        "Co-Working / Social Spaces"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/projects/godrej-river-royale-exterior.webp",
+      "alt": "Godrej River Royale Mahalunge Pune residential towers exterior perspective",
+      "caption": "Godrej River Royale — Mahalunge, Pune West",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/godrej-river-royale-clubhouse.webp",
+      "alt": "Godrej River Royale Mahalunge clubhouse and swimming pool deck",
+      "caption": "Clubhouse & leisure amenities at Godrej River Royale",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/godrej-river-royale-interior.webp",
+      "alt": "Godrej River Royale Mahalunge 3 & 4 BHK apartment living space",
+      "caption": "3 & 4 BHK living & balcony layout",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/godrej-river-royale-podium.webp",
+      "alt": "Godrej River Royale Mahalunge landscaped greens and open podium",
+      "caption": "Open landscaped greens at Godrej River Royale",
+      "width": 1200,
+      "height": 800
+    }
+  ],
+  "location": {
+    "lat": 18.5735,
+    "lng": 73.7512,
+    "address": "Godrej River Royale, Mahalunge, Pune West, Pune, Maharashtra",
+    "googleMapsQuery": "Godrej+River+Royale+Mahalunge+Pune+Maharashtra",
+    "nearbyLandmarks": [
+      {
+        "category": "IT Park",
+        "name": "Balewadi High Street & Hinjewadi Phase 1",
+        "distance": "3.5 km",
+        "driveTime": "9 mins"
+      },
+      {
+        "category": "Metro",
+        "name": "Balewadi / Baner Metro Line 3 Station",
+        "distance": "2.8 km",
+        "driveTime": "8 mins"
+      },
+      {
+        "category": "School",
+        "name": "Global Indian International School / Orchid",
+        "distance": "2.9 km",
+        "driveTime": "8 mins"
+      },
+      {
+        "category": "Hospital",
+        "name": "Jupiter Hospital, Baner",
+        "distance": "4.6 km",
+        "driveTime": "12 mins"
+      },
+      {
+        "category": "Highway/Mall",
+        "name": "Mumbai–Pune Bypass (NH-48)",
+        "distance": "2.0 km",
+        "driveTime": "6 mins"
+      },
+      {
+        "category": "Airport",
+        "name": "Pune International Airport, Lohegaon",
+        "distance": "22.5 km",
+        "driveTime": "48 mins"
+      }
+    ]
+  },
+  "googleMapsReviewUrl": "https://www.google.com/maps/search/?api=1&query=Godrej%20River%20Royale%20Mahalunge%20Pune",
+  "faqs": [
+    {
+      "question": "What is the possession date of Godrej River Royale in Mahalunge?",
+      "answer": "Godrej River Royale is a new-launch project in Mahalunge with possession listed for Mar 2029."
+    },
+    {
+      "question": "Is Godrej River Royale RERA registered?",
+      "answer": "Godrej River Royale is listed as RERA-approved; buyers should verify the exact MahaRERA certificate number directly on maharera.maharashtra.gov.in or request it from the builder desk."
+    },
+    {
+      "question": "What are the flat configurations and prices at Godrej River Royale?",
+      "answer": "Godrej River Royale offers 3 & 4 BHK apartments (1,688 – 2,529 sq.ft) priced in the range of ₹2.92 Cr – ₹4.54 Cr*."
+    },
+    {
+      "question": "Who is the developer of Godrej River Royale?",
+      "answer": "Godrej River Royale is developed by Godrej Properties."
+    },
+    {
+      "question": "How can I get the brochure and floor plans for Godrej River Royale?",
+      "answer": "Click 'Send Enquiry' on this page (no signup required) to request the official brochure, floor plans, and latest cost sheet for Godrej River Royale."
+    }
+  ]
+}

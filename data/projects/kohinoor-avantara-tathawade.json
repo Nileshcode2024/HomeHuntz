@@ -1,0 +1,205 @@
+{
+  "slug": "kohinoor-avantara-tathawade",
+  "isDummySample": false,
+  "name": "Kohinoor Avantara",
+  "builder": "Kohinoor Group Pune",
+  "locality": "Tathawade",
+  "localitySlug": "tathawade",
+  "microLocation": "Tathawade, Pune West",
+  "city": "Pune",
+  "startingPriceLakhs": 92,
+  "startingPriceDisplay": "₹92 Lakhs*",
+  "usp": "Private, low-density living with just 8 units per floor",
+  "badge": "New Launch",
+  "status": "New Launch",
+  "launchDate": "2026",
+  "launchDateISO": "2026-11-05",
+  "possessionDate": "Mar 2032",
+  "possessionYear": 2032,
+  "rera": {
+    "number": "Verify on MahaRERA",
+    "portalUrl": "https://maharera.maharashtra.gov.in/",
+    "validTill": "Mar 2032",
+    "status": "RERA Approved — Verify certificate ID on MahaRERA"
+  },
+  "totalLandArea": "Mixed-Use Residential Parcel",
+  "totalTowers": "Multi-Tower High-Rise",
+  "totalUnits": 0,
+  "floors": "High-Rise Residential Towers",
+  "lastUpdated": "2026-12-07",
+  "geoSummary": "Kohinoor Avantara by Kohinoor Group Pune is a listed as RERA-approved (verify exact certificate on MahaRERA) new-launch residential project in Tathawade, Pune West. It offers 2 & 3 BHK apartments (704 – 1,087 sq.ft) priced between ₹92 L – ₹1.43 Cr, with possession scheduled for Mar 2032.",
+  "overview": [
+    "Kohinoor Avantara is an active new-launch residential development in Tathawade, Pune West by Kohinoor Group Pune, offering thoughtfully designed 2 & 3 BHK apartments priced from ₹92 Lakhs*.",
+    "Highlights include: Private, low-density living with just 8 units per floor; Integrated G+2 floor shopping complex within the project; Native forest zone, pet's park, and Greenhouse Pavilion. Buyers can verify official phase approvals on the MahaRERA portal and request current cost sheets and floor plans directly through HomeHuntz."
+  ],
+  "highlights": [
+    "Private, low-density living with just 8 units per floor",
+    "Integrated G+2 floor shopping complex within the project",
+    "Native forest zone, pet's park, and Greenhouse Pavilion"
+  ],
+  "configurations": [
+    {
+      "bhkType": "2 BHK Apartment",
+      "bhkCount": 2,
+      "carpetAreaSqFt": "704 – 1,087 sq.ft",
+      "priceMinLakhs": 92,
+      "priceMaxLakhs": 116.22,
+      "priceDisplay": "₹92 L – ₹1.16 Cr*"
+    },
+    {
+      "bhkType": "3 BHK Apartment",
+      "bhkCount": 3,
+      "carpetAreaSqFt": "704 – 1,087 sq.ft",
+      "priceMinLakhs": 117.5,
+      "priceMaxLakhs": 143,
+      "priceDisplay": "₹1.18 Cr – ₹1.43 Cr*"
+    }
+  ],
+  "amenities": [
+    {
+      "category": "Sports",
+      "items": [
+        "Multi-purpose Court",
+        "Jogging Track",
+        "Outdoor Play Zone"
+      ]
+    },
+    {
+      "category": "Wellness",
+      "items": [
+        "Swimming Pool",
+        "Gymnasium",
+        "Yoga & Meditation Area"
+      ]
+    },
+    {
+      "category": "Kids",
+      "items": [
+        "Children's Play Area",
+        "Kids Pool",
+        "Indoor Games Room"
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        "24x7 Security",
+        "CCTV Surveillance",
+        "Access Controlled Lobbies"
+      ]
+    },
+    {
+      "category": "Green/Eco",
+      "items": [
+        "Landscaped Open Greens",
+        "Rainwater Harvesting",
+        "Solar Common Lighting"
+      ]
+    },
+    {
+      "category": "Clubhouse",
+      "items": [
+        "Resident Clubhouse",
+        "Multipurpose Lounge",
+        "Co-Working / Social Spaces"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/projects/kohinoor-avantara-exterior.webp",
+      "alt": "Kohinoor Avantara Tathawade Pune residential towers exterior perspective",
+      "caption": "Kohinoor Avantara — Tathawade, Pune West",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/kohinoor-avantara-clubhouse.webp",
+      "alt": "Kohinoor Avantara Tathawade clubhouse and swimming pool deck",
+      "caption": "Clubhouse & leisure amenities at Kohinoor Avantara",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/kohinoor-avantara-interior.webp",
+      "alt": "Kohinoor Avantara Tathawade 2 & 3 BHK apartment living space",
+      "caption": "2 & 3 BHK living & balcony layout",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/kohinoor-avantara-podium.webp",
+      "alt": "Kohinoor Avantara Tathawade landscaped greens and open podium",
+      "caption": "Open landscaped greens at Kohinoor Avantara",
+      "width": 1200,
+      "height": 800
+    }
+  ],
+  "location": {
+    "lat": 18.6152,
+    "lng": 73.7495,
+    "address": "Kohinoor Avantara, Tathawade, Pune West, Pune, Maharashtra",
+    "googleMapsQuery": "Kohinoor+Avantara+Tathawade+Pune+Maharashtra",
+    "nearbyLandmarks": [
+      {
+        "category": "Highway/Mall",
+        "name": "Bhumkar Chowk & NH-48 Bypass",
+        "distance": "1.8 km",
+        "driveTime": "5 mins"
+      },
+      {
+        "category": "Highway/Mall",
+        "name": "Phoenix Mall of the Millennium, Wakad",
+        "distance": "2.8 km",
+        "driveTime": "7 mins"
+      },
+      {
+        "category": "IT Park",
+        "name": "Hinjewadi Phase 1 & 2 IT Park",
+        "distance": "5.2 km",
+        "driveTime": "13 mins"
+      },
+      {
+        "category": "School",
+        "name": "Indira National School & Balaji University",
+        "distance": "1.2 km",
+        "driveTime": "4 mins"
+      },
+      {
+        "category": "Hospital",
+        "name": "Aditya Birla Memorial Hospital",
+        "distance": "4.0 km",
+        "driveTime": "10 mins"
+      },
+      {
+        "category": "Airport",
+        "name": "Pune International Airport, Lohegaon",
+        "distance": "25.0 km",
+        "driveTime": "50 mins"
+      }
+    ]
+  },
+  "googleMapsReviewUrl": "https://www.google.com/maps/search/?api=1&query=Kohinoor%20Avantara%20Tathawade%20Pune",
+  "faqs": [
+    {
+      "question": "What is the possession date of Kohinoor Avantara in Tathawade?",
+      "answer": "Kohinoor Avantara is a new-launch project in Tathawade with possession listed for Mar 2032."
+    },
+    {
+      "question": "Is Kohinoor Avantara RERA registered?",
+      "answer": "Kohinoor Avantara is listed as RERA-approved; buyers should verify the exact MahaRERA certificate number directly on maharera.maharashtra.gov.in or request it from the builder desk."
+    },
+    {
+      "question": "What are the flat configurations and prices at Kohinoor Avantara?",
+      "answer": "Kohinoor Avantara offers 2 & 3 BHK apartments (704 – 1,087 sq.ft) priced in the range of ₹92 L – ₹1.43 Cr*."
+    },
+    {
+      "question": "Who is the developer of Kohinoor Avantara?",
+      "answer": "Kohinoor Avantara is developed by Kohinoor Group Pune."
+    },
+    {
+      "question": "How can I get the brochure and floor plans for Kohinoor Avantara?",
+      "answer": "Click 'Send Enquiry' on this page (no signup required) to request the official brochure, floor plans, and latest cost sheet for Kohinoor Avantara."
+    }
+  ]
+}

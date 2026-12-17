@@ -1,0 +1,205 @@
+{
+  "slug": "vardhaman-altezza-tathawade",
+  "isDummySample": false,
+  "name": "Vardhaman Altezza",
+  "builder": "Shree Vardhaman Associates",
+  "locality": "Tathawade",
+  "localitySlug": "tathawade",
+  "microLocation": "Tathawade, Pune West",
+  "city": "Pune",
+  "startingPriceLakhs": 51.84,
+  "startingPriceDisplay": "₹51.84 Lakhs*",
+  "usp": "Meticulously planned 2 & 3 BHK residences with premium specs",
+  "badge": "New Launch",
+  "status": "New Launch",
+  "launchDate": "2026",
+  "launchDateISO": "2026-08-18",
+  "possessionDate": "Jun 2028",
+  "possessionYear": 2028,
+  "rera": {
+    "number": "Verify on MahaRERA",
+    "portalUrl": "https://maharera.maharashtra.gov.in/",
+    "validTill": "Jun 2028",
+    "status": "RERA Approved — Verify certificate ID on MahaRERA"
+  },
+  "totalLandArea": "Urban Residential Plot",
+  "totalTowers": "Multi-Tower High-Rise",
+  "totalUnits": 0,
+  "floors": "High-Rise Residential Towers",
+  "lastUpdated": "2026-12-07",
+  "geoSummary": "Vardhaman Altezza by Shree Vardhaman Associates is a listed as RERA-approved (verify exact certificate on MahaRERA) new-launch residential project in Tathawade, Pune West. It offers 2 & 3 BHK apartments (576 – 1,113 sq.ft) priced between ₹51.84 L – ₹1 Cr, with possession scheduled for Jun 2028.",
+  "overview": [
+    "Vardhaman Altezza is an active new-launch residential development in Tathawade, Pune West by Shree Vardhaman Associates, offering thoughtfully designed 2 & 3 BHK apartments priced from ₹51.84 Lakhs*.",
+    "Highlights include: Meticulously planned 2 & 3 BHK residences with premium specs; Advanced aluminum formwork earthquake resistant RCC structure; 3-tier security with CCTV and biometric door locks. Buyers can verify official phase approvals on the MahaRERA portal and request current cost sheets and floor plans directly through HomeHuntz."
+  ],
+  "highlights": [
+    "Meticulously planned 2 & 3 BHK residences with premium specs",
+    "Advanced aluminum formwork earthquake resistant RCC structure",
+    "3-tier security with CCTV and biometric door locks"
+  ],
+  "configurations": [
+    {
+      "bhkType": "2 BHK Apartment",
+      "bhkCount": 2,
+      "carpetAreaSqFt": "576 – 1,113 sq.ft",
+      "priceMinLakhs": 51.84,
+      "priceMaxLakhs": 74.72,
+      "priceDisplay": "₹51.84 L – ₹74.72 L*"
+    },
+    {
+      "bhkType": "3 BHK Apartment",
+      "bhkCount": 3,
+      "carpetAreaSqFt": "576 – 1,113 sq.ft",
+      "priceMinLakhs": 75.92,
+      "priceMaxLakhs": 100,
+      "priceDisplay": "₹75.92 L – ₹1 Cr*"
+    }
+  ],
+  "amenities": [
+    {
+      "category": "Sports",
+      "items": [
+        "Multi-purpose Court",
+        "Jogging Track",
+        "Outdoor Play Zone"
+      ]
+    },
+    {
+      "category": "Wellness",
+      "items": [
+        "Swimming Pool",
+        "Gymnasium",
+        "Yoga & Meditation Area"
+      ]
+    },
+    {
+      "category": "Kids",
+      "items": [
+        "Children's Play Area",
+        "Kids Pool",
+        "Indoor Games Room"
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        "24x7 Security",
+        "CCTV Surveillance",
+        "Access Controlled Lobbies"
+      ]
+    },
+    {
+      "category": "Green/Eco",
+      "items": [
+        "Landscaped Open Greens",
+        "Rainwater Harvesting",
+        "Solar Common Lighting"
+      ]
+    },
+    {
+      "category": "Clubhouse",
+      "items": [
+        "Resident Clubhouse",
+        "Multipurpose Lounge",
+        "Co-Working / Social Spaces"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/projects/vardhaman-altezza-exterior.webp",
+      "alt": "Vardhaman Altezza Tathawade Pune residential towers exterior perspective",
+      "caption": "Vardhaman Altezza — Tathawade, Pune West",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/vardhaman-altezza-clubhouse.webp",
+      "alt": "Vardhaman Altezza Tathawade clubhouse and swimming pool deck",
+      "caption": "Clubhouse & leisure amenities at Vardhaman Altezza",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/vardhaman-altezza-interior.webp",
+      "alt": "Vardhaman Altezza Tathawade 2 & 3 BHK apartment living space",
+      "caption": "2 & 3 BHK living & balcony layout",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/vardhaman-altezza-podium.webp",
+      "alt": "Vardhaman Altezza Tathawade landscaped greens and open podium",
+      "caption": "Open landscaped greens at Vardhaman Altezza",
+      "width": 1200,
+      "height": 800
+    }
+  ],
+  "location": {
+    "lat": 18.6152,
+    "lng": 73.7495,
+    "address": "Vardhaman Altezza, Tathawade, Pune West, Pune, Maharashtra",
+    "googleMapsQuery": "Vardhaman+Altezza+Tathawade+Pune+Maharashtra",
+    "nearbyLandmarks": [
+      {
+        "category": "Highway/Mall",
+        "name": "Bhumkar Chowk & NH-48 Bypass",
+        "distance": "1.8 km",
+        "driveTime": "5 mins"
+      },
+      {
+        "category": "Highway/Mall",
+        "name": "Phoenix Mall of the Millennium, Wakad",
+        "distance": "2.8 km",
+        "driveTime": "7 mins"
+      },
+      {
+        "category": "IT Park",
+        "name": "Hinjewadi Phase 1 & 2 IT Park",
+        "distance": "5.2 km",
+        "driveTime": "13 mins"
+      },
+      {
+        "category": "School",
+        "name": "Indira National School & Balaji University",
+        "distance": "1.2 km",
+        "driveTime": "4 mins"
+      },
+      {
+        "category": "Hospital",
+        "name": "Aditya Birla Memorial Hospital",
+        "distance": "4.0 km",
+        "driveTime": "10 mins"
+      },
+      {
+        "category": "Airport",
+        "name": "Pune International Airport, Lohegaon",
+        "distance": "25.0 km",
+        "driveTime": "50 mins"
+      }
+    ]
+  },
+  "googleMapsReviewUrl": "https://www.google.com/maps/search/?api=1&query=Vardhaman%20Altezza%20Tathawade%20Pune",
+  "faqs": [
+    {
+      "question": "What is the possession date of Vardhaman Altezza in Tathawade?",
+      "answer": "Vardhaman Altezza is a new-launch project in Tathawade with possession listed for Jun 2028."
+    },
+    {
+      "question": "Is Vardhaman Altezza RERA registered?",
+      "answer": "Vardhaman Altezza is listed as RERA-approved; buyers should verify the exact MahaRERA certificate number directly on maharera.maharashtra.gov.in or request it from the builder desk."
+    },
+    {
+      "question": "What are the flat configurations and prices at Vardhaman Altezza?",
+      "answer": "Vardhaman Altezza offers 2 & 3 BHK apartments (576 – 1,113 sq.ft) priced in the range of ₹51.84 L – ₹1 Cr*."
+    },
+    {
+      "question": "Who is the developer of Vardhaman Altezza?",
+      "answer": "Vardhaman Altezza is developed by Shree Vardhaman Associates."
+    },
+    {
+      "question": "How can I get the brochure and floor plans for Vardhaman Altezza?",
+      "answer": "Click 'Send Enquiry' on this page (no signup required) to request the official brochure, floor plans, and latest cost sheet for Vardhaman Altezza."
+    }
+  ]
+}

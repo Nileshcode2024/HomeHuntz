@@ -1,0 +1,205 @@
+{
+  "slug": "shapoorji-pallonji-vyomora-hinjewadi",
+  "isDummySample": false,
+  "name": "Shapoorji Pallonji Vyomora",
+  "builder": "Shapoorji Pallonji Real Estate",
+  "locality": "Hinjewadi",
+  "localitySlug": "hinjewadi",
+  "microLocation": "Hinjewadi, Pune West",
+  "city": "Pune",
+  "startingPriceLakhs": 88.19,
+  "startingPriceDisplay": "₹88.19 Lakhs*",
+  "usp": "Expansive 25-acre integrated township with open green spaces",
+  "badge": "New Launch",
+  "status": "New Launch",
+  "launchDate": "2026",
+  "launchDateISO": "2026-11-10",
+  "possessionDate": "Apr 2031",
+  "possessionYear": 2031,
+  "rera": {
+    "number": "PR1260002600999",
+    "portalUrl": "https://maharera.maharashtra.gov.in/",
+    "validTill": "Apr 2031",
+    "status": "MahaRERA Registered"
+  },
+  "totalLandArea": "25-Acre Integrated Township",
+  "totalTowers": "Multi-Tower High-Rise",
+  "totalUnits": 0,
+  "floors": "High-Rise Residential Towers",
+  "lastUpdated": "2026-12-07",
+  "geoSummary": "Shapoorji Pallonji Vyomora by Shapoorji Pallonji Real Estate is a MahaRERA registered (PR1260002600999) new-launch residential project in Hinjewadi, Pune West. It offers 2 & 3 BHK apartments (2 & 3 BHK Spacious Layouts) priced between ₹88.19 L – ₹2.16 Cr, with possession scheduled for Apr 2031.",
+  "overview": [
+    "Shapoorji Pallonji Vyomora is an active new-launch residential development in Hinjewadi, Pune West by Shapoorji Pallonji Real Estate, offering thoughtfully designed 2 & 3 BHK apartments priced from ₹88.19 Lakhs*.",
+    "Highlights include: Expansive 25-acre integrated township with open green spaces; 25,454 sq.ft grand clubhouse with premium lifestyle amenities; Low-density community with Vaastu-compliant homes. Buyers can verify official phase approvals on the MahaRERA portal and request current cost sheets and floor plans directly through HomeHuntz."
+  ],
+  "highlights": [
+    "Expansive 25-acre integrated township with open green spaces",
+    "25,454 sq.ft grand clubhouse with premium lifestyle amenities",
+    "Low-density community with Vaastu-compliant homes"
+  ],
+  "configurations": [
+    {
+      "bhkType": "2 BHK Apartment",
+      "bhkCount": 2,
+      "carpetAreaSqFt": "2 & 3 BHK Spacious Layouts",
+      "priceMinLakhs": 88.19,
+      "priceMaxLakhs": 148.9,
+      "priceDisplay": "₹88.19 L – ₹1.49 Cr*"
+    },
+    {
+      "bhkType": "3 BHK Apartment",
+      "bhkCount": 3,
+      "carpetAreaSqFt": "2 & 3 BHK Spacious Layouts",
+      "priceMinLakhs": 152.09,
+      "priceMaxLakhs": 216,
+      "priceDisplay": "₹1.52 Cr – ₹2.16 Cr*"
+    }
+  ],
+  "amenities": [
+    {
+      "category": "Sports",
+      "items": [
+        "Multi-purpose Court",
+        "Jogging Track",
+        "Outdoor Play Zone"
+      ]
+    },
+    {
+      "category": "Wellness",
+      "items": [
+        "Swimming Pool",
+        "Gymnasium",
+        "Yoga & Meditation Area"
+      ]
+    },
+    {
+      "category": "Kids",
+      "items": [
+        "Children's Play Area",
+        "Kids Pool",
+        "Indoor Games Room"
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        "24x7 Security",
+        "CCTV Surveillance",
+        "Access Controlled Lobbies"
+      ]
+    },
+    {
+      "category": "Green/Eco",
+      "items": [
+        "Landscaped Open Greens",
+        "Rainwater Harvesting",
+        "Solar Common Lighting"
+      ]
+    },
+    {
+      "category": "Clubhouse",
+      "items": [
+        "Resident Clubhouse",
+        "Multipurpose Lounge",
+        "Co-Working / Social Spaces"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/projects/sp-vyomora-exterior.webp",
+      "alt": "Shapoorji Pallonji Vyomora Hinjewadi Pune residential towers exterior perspective",
+      "caption": "Shapoorji Pallonji Vyomora — Hinjewadi, Pune West",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/sp-vyomora-clubhouse.webp",
+      "alt": "Shapoorji Pallonji Vyomora Hinjewadi clubhouse and swimming pool deck",
+      "caption": "Clubhouse & leisure amenities at Shapoorji Pallonji Vyomora",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/sp-vyomora-interior.webp",
+      "alt": "Shapoorji Pallonji Vyomora Hinjewadi 2 & 3 BHK apartment living space",
+      "caption": "2 & 3 BHK living & balcony layout",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/sp-vyomora-podium.webp",
+      "alt": "Shapoorji Pallonji Vyomora Hinjewadi landscaped greens and open podium",
+      "caption": "Open landscaped greens at Shapoorji Pallonji Vyomora",
+      "width": 1200,
+      "height": 800
+    }
+  ],
+  "location": {
+    "lat": 18.5913,
+    "lng": 73.7189,
+    "address": "Shapoorji Pallonji Vyomora, Hinjewadi, Pune West, Pune, Maharashtra",
+    "googleMapsQuery": "Shapoorji+Pallonji+Vyomora+Hinjewadi+Pune+Maharashtra",
+    "nearbyLandmarks": [
+      {
+        "category": "IT Park",
+        "name": "Rajiv Gandhi Infotech Park (Hinjewadi)",
+        "distance": "1.5 km",
+        "driveTime": "5 mins"
+      },
+      {
+        "category": "Metro",
+        "name": "Hinjewadi Metro Line 3 Corridor",
+        "distance": "1.2 km",
+        "driveTime": "4 mins"
+      },
+      {
+        "category": "School",
+        "name": "Pawar Public School, Hinjewadi",
+        "distance": "2.2 km",
+        "driveTime": "7 mins"
+      },
+      {
+        "category": "Hospital",
+        "name": "Ruby Hall Clinic, Hinjewadi",
+        "distance": "3.2 km",
+        "driveTime": "9 mins"
+      },
+      {
+        "category": "Highway/Mall",
+        "name": "Xion Mall / Phoenix Mall of the Millennium",
+        "distance": "6.5 km",
+        "driveTime": "15 mins"
+      },
+      {
+        "category": "Airport",
+        "name": "Pune International Airport, Lohegaon",
+        "distance": "26.0 km",
+        "driveTime": "55 mins"
+      }
+    ]
+  },
+  "googleMapsReviewUrl": "https://www.google.com/maps/search/?api=1&query=Shapoorji%20Pallonji%20Vyomora%20Hinjewadi%20Pune",
+  "faqs": [
+    {
+      "question": "What is the possession date of Shapoorji Pallonji Vyomora in Hinjewadi?",
+      "answer": "Shapoorji Pallonji Vyomora is a new-launch project in Hinjewadi with possession listed for Apr 2031."
+    },
+    {
+      "question": "Is Shapoorji Pallonji Vyomora RERA registered?",
+      "answer": "Yes, Shapoorji Pallonji Vyomora carries MahaRERA registration number PR1260002600999. Verify exact phase certificates on maharera.maharashtra.gov.in before booking."
+    },
+    {
+      "question": "What are the flat configurations and prices at Shapoorji Pallonji Vyomora?",
+      "answer": "Shapoorji Pallonji Vyomora offers 2 & 3 BHK apartments (2 & 3 BHK Spacious Layouts) priced in the range of ₹88.19 L – ₹2.16 Cr*."
+    },
+    {
+      "question": "Who is the developer of Shapoorji Pallonji Vyomora?",
+      "answer": "Shapoorji Pallonji Vyomora is developed by Shapoorji Pallonji Real Estate."
+    },
+    {
+      "question": "How can I get the brochure and floor plans for Shapoorji Pallonji Vyomora?",
+      "answer": "Click 'Send Enquiry' on this page (no signup required) to request the official brochure, floor plans, and latest cost sheet for Shapoorji Pallonji Vyomora."
+    }
+  ]
+}

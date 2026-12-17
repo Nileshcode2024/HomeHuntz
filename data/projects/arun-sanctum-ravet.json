@@ -1,0 +1,205 @@
+{
+  "slug": "arun-sanctum-ravet",
+  "isDummySample": false,
+  "name": "Arun Sanctum",
+  "builder": "Arun Sheth & Co. / Arun Group",
+  "locality": "Ravet",
+  "localitySlug": "ravet",
+  "microLocation": "Ravet, Pune West",
+  "city": "Pune",
+  "startingPriceLakhs": 85.48,
+  "startingPriceDisplay": "₹85.48 Lakhs*",
+  "usp": "Comprehensive sports zone with cricket pitch and tennis court",
+  "badge": "New Launch",
+  "status": "New Launch",
+  "launchDate": "2026",
+  "launchDateISO": "2026-10-02",
+  "possessionDate": "Dec 2030",
+  "possessionYear": 2030,
+  "rera": {
+    "number": "P52100078503",
+    "portalUrl": "https://maharera.maharashtra.gov.in/",
+    "validTill": "Dec 2030",
+    "status": "MahaRERA Registered"
+  },
+  "totalLandArea": "Residential Community Parcel",
+  "totalTowers": "Multi-Tower High-Rise",
+  "totalUnits": 0,
+  "floors": "High-Rise Residential Towers",
+  "lastUpdated": "2026-12-07",
+  "geoSummary": "Arun Sanctum by Arun Sheth & Co. / Arun Group is a MahaRERA registered (P52100078503) new-launch residential project in Ravet, Pune West. It offers 2 & 3 BHK apartments (718 – 1,092 sq.ft) priced between ₹85.48 L – ₹1.3 Cr, with possession scheduled for Dec 2030.",
+  "overview": [
+    "Arun Sanctum is an active new-launch residential development in Ravet, Pune West by Arun Sheth & Co. / Arun Group, offering thoughtfully designed 2 & 3 BHK apartments priced from ₹85.48 Lakhs*.",
+    "Highlights include: Comprehensive sports zone with cricket pitch and tennis court; Integrated wellness center with gym and yoga area; Direct access to Arise International School (800m). Buyers can verify official phase approvals on the MahaRERA portal and request current cost sheets and floor plans directly through HomeHuntz."
+  ],
+  "highlights": [
+    "Comprehensive sports zone with cricket pitch and tennis court",
+    "Integrated wellness center with gym and yoga area",
+    "Direct access to Arise International School (800m)"
+  ],
+  "configurations": [
+    {
+      "bhkType": "2 BHK Apartment",
+      "bhkCount": 2,
+      "carpetAreaSqFt": "718 – 1,092 sq.ft",
+      "priceMinLakhs": 85.48,
+      "priceMaxLakhs": 106.63,
+      "priceDisplay": "₹85.48 L – ₹1.07 Cr*"
+    },
+    {
+      "bhkType": "3 BHK Apartment",
+      "bhkCount": 3,
+      "carpetAreaSqFt": "718 – 1,092 sq.ft",
+      "priceMinLakhs": 107.74,
+      "priceMaxLakhs": 130,
+      "priceDisplay": "₹1.08 Cr – ₹1.3 Cr*"
+    }
+  ],
+  "amenities": [
+    {
+      "category": "Sports",
+      "items": [
+        "Multi-purpose Court",
+        "Jogging Track",
+        "Outdoor Play Zone"
+      ]
+    },
+    {
+      "category": "Wellness",
+      "items": [
+        "Swimming Pool",
+        "Gymnasium",
+        "Yoga & Meditation Area"
+      ]
+    },
+    {
+      "category": "Kids",
+      "items": [
+        "Children's Play Area",
+        "Kids Pool",
+        "Indoor Games Room"
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        "24x7 Security",
+        "CCTV Surveillance",
+        "Access Controlled Lobbies"
+      ]
+    },
+    {
+      "category": "Green/Eco",
+      "items": [
+        "Landscaped Open Greens",
+        "Rainwater Harvesting",
+        "Solar Common Lighting"
+      ]
+    },
+    {
+      "category": "Clubhouse",
+      "items": [
+        "Resident Clubhouse",
+        "Multipurpose Lounge",
+        "Co-Working / Social Spaces"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/projects/arun-sanctum-exterior.webp",
+      "alt": "Arun Sanctum Ravet Pune residential towers exterior perspective",
+      "caption": "Arun Sanctum — Ravet, Pune West",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/arun-sanctum-clubhouse.webp",
+      "alt": "Arun Sanctum Ravet clubhouse and swimming pool deck",
+      "caption": "Clubhouse & leisure amenities at Arun Sanctum",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/arun-sanctum-interior.webp",
+      "alt": "Arun Sanctum Ravet 2 & 3 BHK apartment living space",
+      "caption": "2 & 3 BHK living & balcony layout",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/arun-sanctum-podium.webp",
+      "alt": "Arun Sanctum Ravet landscaped greens and open podium",
+      "caption": "Open landscaped greens at Arun Sanctum",
+      "width": 1200,
+      "height": 800
+    }
+  ],
+  "location": {
+    "lat": 18.6479,
+    "lng": 73.7493,
+    "address": "Arun Sanctum, Ravet, Pune West, Pune, Maharashtra",
+    "googleMapsQuery": "Arun+Sanctum+Ravet+Pune+Maharashtra",
+    "nearbyLandmarks": [
+      {
+        "category": "Highway/Mall",
+        "name": "Mumbai–Pune Expressway Entry",
+        "distance": "2.2 km",
+        "driveTime": "6 mins"
+      },
+      {
+        "category": "School",
+        "name": "Arise International School / D.Y. Patil",
+        "distance": "1.0 km",
+        "driveTime": "4 mins"
+      },
+      {
+        "category": "Hospital",
+        "name": "Aditya Birla Memorial Hospital",
+        "distance": "5.2 km",
+        "driveTime": "12 mins"
+      },
+      {
+        "category": "Metro",
+        "name": "PCMC Metro Station (Purple Line)",
+        "distance": "7.8 km",
+        "driveTime": "18 mins"
+      },
+      {
+        "category": "IT Park",
+        "name": "Hinjewadi Phase 1 IT Park",
+        "distance": "9.5 km",
+        "driveTime": "20 mins"
+      },
+      {
+        "category": "Airport",
+        "name": "Pune International Airport, Lohegaon",
+        "distance": "27.0 km",
+        "driveTime": "55 mins"
+      }
+    ]
+  },
+  "googleMapsReviewUrl": "https://www.google.com/maps/search/?api=1&query=Arun%20Sanctum%20Ravet%20Pune",
+  "faqs": [
+    {
+      "question": "What is the possession date of Arun Sanctum in Ravet?",
+      "answer": "Arun Sanctum is a new-launch project in Ravet with possession listed for Dec 2030."
+    },
+    {
+      "question": "Is Arun Sanctum RERA registered?",
+      "answer": "Yes, Arun Sanctum carries MahaRERA registration number P52100078503. Verify exact phase certificates on maharera.maharashtra.gov.in before booking."
+    },
+    {
+      "question": "What are the flat configurations and prices at Arun Sanctum?",
+      "answer": "Arun Sanctum offers 2 & 3 BHK apartments (718 – 1,092 sq.ft) priced in the range of ₹85.48 L – ₹1.3 Cr*."
+    },
+    {
+      "question": "Who is the developer of Arun Sanctum?",
+      "answer": "Arun Sanctum is developed by Arun Sheth & Co. / Arun Group."
+    },
+    {
+      "question": "How can I get the brochure and floor plans for Arun Sanctum?",
+      "answer": "Click 'Send Enquiry' on this page (no signup required) to request the official brochure, floor plans, and latest cost sheet for Arun Sanctum."
+    }
+  ]
+}

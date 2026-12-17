@@ -1,0 +1,205 @@
+{
+  "slug": "dream-velmore-balewadi",
+  "isDummySample": false,
+  "name": "Dream Velmore",
+  "builder": "Dream Group Pune",
+  "locality": "Balewadi",
+  "localitySlug": "balewadi",
+  "microLocation": "Balewadi, Pune West",
+  "city": "Pune",
+  "startingPriceLakhs": 217,
+  "startingPriceDisplay": "₹2.17 Cr*",
+  "usp": "Double-height entrance lobby in every tower with Italian marble",
+  "badge": "New Launch",
+  "status": "New Launch",
+  "launchDate": "2026",
+  "launchDateISO": "2026-11-12",
+  "possessionDate": "Dec 2032",
+  "possessionYear": 2032,
+  "rera": {
+    "number": "PM1260002600744",
+    "portalUrl": "https://maharera.maharashtra.gov.in/",
+    "validTill": "Dec 2032",
+    "status": "MahaRERA Registered"
+  },
+  "totalLandArea": "Luxury High-Rise Parcel",
+  "totalTowers": "Multi-Tower High-Rise",
+  "totalUnits": 0,
+  "floors": "High-Rise Residential Towers",
+  "lastUpdated": "2026-12-07",
+  "geoSummary": "Dream Velmore by Dream Group Pune is a MahaRERA registered (PM1260002600744) new-launch residential project in Balewadi, Pune West. It offers 3 & 4 BHK apartments (1,294 – 1,980 sq.ft) priced between ₹2.17 Cr – ₹3.8 Cr, with possession scheduled for Dec 2032.",
+  "overview": [
+    "Dream Velmore is an active new-launch residential development in Balewadi, Pune West by Dream Group Pune, offering thoughtfully designed 3 & 4 BHK apartments priced from ₹2.17 Cr*.",
+    "Highlights include: Double-height entrance lobby in every tower with Italian marble; 50,000 sq.ft landmark clubhouse with 40+ curated amenities; Elite residences with 60% open space. Buyers can verify official phase approvals on the MahaRERA portal and request current cost sheets and floor plans directly through HomeHuntz."
+  ],
+  "highlights": [
+    "Double-height entrance lobby in every tower with Italian marble",
+    "50,000 sq.ft landmark clubhouse with 40+ curated amenities",
+    "Elite residences with 60% open space"
+  ],
+  "configurations": [
+    {
+      "bhkType": "3 BHK Apartment",
+      "bhkCount": 3,
+      "carpetAreaSqFt": "1,294 – 1,980 sq.ft",
+      "priceMinLakhs": 217,
+      "priceMaxLakhs": 294.43,
+      "priceDisplay": "₹2.17 Cr – ₹2.94 Cr*"
+    },
+    {
+      "bhkType": "4 BHK Apartment",
+      "bhkCount": 4,
+      "carpetAreaSqFt": "1,294 – 1,980 sq.ft",
+      "priceMinLakhs": 298.5,
+      "priceMaxLakhs": 380,
+      "priceDisplay": "₹2.98 Cr – ₹3.8 Cr*"
+    }
+  ],
+  "amenities": [
+    {
+      "category": "Sports",
+      "items": [
+        "Multi-purpose Court",
+        "Jogging Track",
+        "Outdoor Play Zone"
+      ]
+    },
+    {
+      "category": "Wellness",
+      "items": [
+        "Swimming Pool",
+        "Gymnasium",
+        "Yoga & Meditation Area"
+      ]
+    },
+    {
+      "category": "Kids",
+      "items": [
+        "Children's Play Area",
+        "Kids Pool",
+        "Indoor Games Room"
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        "24x7 Security",
+        "CCTV Surveillance",
+        "Access Controlled Lobbies"
+      ]
+    },
+    {
+      "category": "Green/Eco",
+      "items": [
+        "Landscaped Open Greens",
+        "Rainwater Harvesting",
+        "Solar Common Lighting"
+      ]
+    },
+    {
+      "category": "Clubhouse",
+      "items": [
+        "Resident Clubhouse",
+        "Multipurpose Lounge",
+        "Co-Working / Social Spaces"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/projects/dream-velmore-exterior.webp",
+      "alt": "Dream Velmore Balewadi Pune residential towers exterior perspective",
+      "caption": "Dream Velmore — Balewadi, Pune West",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/dream-velmore-clubhouse.webp",
+      "alt": "Dream Velmore Balewadi clubhouse and swimming pool deck",
+      "caption": "Clubhouse & leisure amenities at Dream Velmore",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/dream-velmore-interior.webp",
+      "alt": "Dream Velmore Balewadi 3 & 4 BHK apartment living space",
+      "caption": "3 & 4 BHK living & balcony layout",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/dream-velmore-podium.webp",
+      "alt": "Dream Velmore Balewadi landscaped greens and open podium",
+      "caption": "Open landscaped greens at Dream Velmore",
+      "width": 1200,
+      "height": 800
+    }
+  ],
+  "location": {
+    "lat": 18.5752,
+    "lng": 73.7712,
+    "address": "Dream Velmore, Balewadi, Pune West, Pune, Maharashtra",
+    "googleMapsQuery": "Dream+Velmore+Balewadi+Pune+Maharashtra",
+    "nearbyLandmarks": [
+      {
+        "category": "IT Park",
+        "name": "Balewadi High Street Commercial Hub",
+        "distance": "1.4 km",
+        "driveTime": "4 mins"
+      },
+      {
+        "category": "Metro",
+        "name": "Balewadi Phata Metro Line 3 Station",
+        "distance": "1.6 km",
+        "driveTime": "5 mins"
+      },
+      {
+        "category": "Hospital",
+        "name": "Jupiter Hospital, Baner",
+        "distance": "2.5 km",
+        "driveTime": "7 mins"
+      },
+      {
+        "category": "School",
+        "name": "MITCON / The Orchid School",
+        "distance": "2.1 km",
+        "driveTime": "6 mins"
+      },
+      {
+        "category": "Highway/Mall",
+        "name": "Phoenix Mall of the Millennium, Wakad",
+        "distance": "4.5 km",
+        "driveTime": "11 mins"
+      },
+      {
+        "category": "Airport",
+        "name": "Pune International Airport, Lohegaon",
+        "distance": "21.0 km",
+        "driveTime": "45 mins"
+      }
+    ]
+  },
+  "googleMapsReviewUrl": "https://www.google.com/maps/search/?api=1&query=Dream%20Velmore%20Balewadi%20Pune",
+  "faqs": [
+    {
+      "question": "What is the possession date of Dream Velmore in Balewadi?",
+      "answer": "Dream Velmore is a new-launch project in Balewadi with possession listed for Dec 2032."
+    },
+    {
+      "question": "Is Dream Velmore RERA registered?",
+      "answer": "Yes, Dream Velmore carries MahaRERA registration number PM1260002600744. Verify exact phase certificates on maharera.maharashtra.gov.in before booking."
+    },
+    {
+      "question": "What are the flat configurations and prices at Dream Velmore?",
+      "answer": "Dream Velmore offers 3 & 4 BHK apartments (1,294 – 1,980 sq.ft) priced in the range of ₹2.17 Cr – ₹3.8 Cr*."
+    },
+    {
+      "question": "Who is the developer of Dream Velmore?",
+      "answer": "Dream Velmore is developed by Dream Group Pune."
+    },
+    {
+      "question": "How can I get the brochure and floor plans for Dream Velmore?",
+      "answer": "Click 'Send Enquiry' on this page (no signup required) to request the official brochure, floor plans, and latest cost sheet for Dream Velmore."
+    }
+  ]
+}

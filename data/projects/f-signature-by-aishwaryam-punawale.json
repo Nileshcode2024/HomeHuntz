@@ -1,0 +1,205 @@
+{
+  "slug": "f-signature-by-aishwaryam-punawale",
+  "isDummySample": false,
+  "name": "F Signature by Aishwaryam",
+  "builder": "Aishwaryam Group",
+  "locality": "Punawale",
+  "localitySlug": "punawale",
+  "microLocation": "Punawale, Pune West",
+  "city": "Pune",
+  "startingPriceLakhs": 79.1,
+  "startingPriceDisplay": "₹79.10 Lakhs*",
+  "usp": "Branded residences with an international lifestyle concept",
+  "badge": "New Launch",
+  "status": "New Launch",
+  "launchDate": "2026",
+  "launchDateISO": "2026-10-19",
+  "possessionDate": "Dec 2027",
+  "possessionYear": 2027,
+  "rera": {
+    "number": "Verify on MahaRERA",
+    "portalUrl": "https://maharera.maharashtra.gov.in/",
+    "validTill": "Dec 2027",
+    "status": "RERA Approved — Verify certificate ID on MahaRERA"
+  },
+  "totalLandArea": "Mixed-Use High Street Parcel",
+  "totalTowers": "Multi-Tower High-Rise",
+  "totalUnits": 0,
+  "floors": "High-Rise Residential Towers",
+  "lastUpdated": "2026-12-07",
+  "geoSummary": "F Signature by Aishwaryam by Aishwaryam Group is a listed as RERA-approved (verify exact certificate on MahaRERA) new-launch residential project in Punawale, Pune West. It offers 2 & 3 BHK apartments (732 – 937 sq.ft) priced between ₹79.1 L – ₹1.02 Cr, with possession scheduled for Dec 2027.",
+  "overview": [
+    "F Signature by Aishwaryam is an active new-launch residential development in Punawale, Pune West by Aishwaryam Group, offering thoughtfully designed 2 & 3 BHK apartments priced from ₹79.10 Lakhs*.",
+    "Highlights include: Branded residences with an international lifestyle concept; Integrated 5-storey commercial high street for daily convenience; Advanced security with video door phones and digital door locks. Buyers can verify official phase approvals on the MahaRERA portal and request current cost sheets and floor plans directly through HomeHuntz."
+  ],
+  "highlights": [
+    "Branded residences with an international lifestyle concept",
+    "Integrated 5-storey commercial high street for daily convenience",
+    "Advanced security with video door phones and digital door locks"
+  ],
+  "configurations": [
+    {
+      "bhkType": "2 BHK Apartment",
+      "bhkCount": 2,
+      "carpetAreaSqFt": "732 – 937 sq.ft",
+      "priceMinLakhs": 79.1,
+      "priceMaxLakhs": 89.98,
+      "priceDisplay": "₹79.1 L – ₹89.98 L*"
+    },
+    {
+      "bhkType": "3 BHK Apartment",
+      "bhkCount": 3,
+      "carpetAreaSqFt": "732 – 937 sq.ft",
+      "priceMinLakhs": 90.55,
+      "priceMaxLakhs": 102,
+      "priceDisplay": "₹90.55 L – ₹1.02 Cr*"
+    }
+  ],
+  "amenities": [
+    {
+      "category": "Sports",
+      "items": [
+        "Multi-purpose Court",
+        "Jogging Track",
+        "Outdoor Play Zone"
+      ]
+    },
+    {
+      "category": "Wellness",
+      "items": [
+        "Swimming Pool",
+        "Gymnasium",
+        "Yoga & Meditation Area"
+      ]
+    },
+    {
+      "category": "Kids",
+      "items": [
+        "Children's Play Area",
+        "Kids Pool",
+        "Indoor Games Room"
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        "24x7 Security",
+        "CCTV Surveillance",
+        "Access Controlled Lobbies"
+      ]
+    },
+    {
+      "category": "Green/Eco",
+      "items": [
+        "Landscaped Open Greens",
+        "Rainwater Harvesting",
+        "Solar Common Lighting"
+      ]
+    },
+    {
+      "category": "Clubhouse",
+      "items": [
+        "Resident Clubhouse",
+        "Multipurpose Lounge",
+        "Co-Working / Social Spaces"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/projects/f-signature-exterior.webp",
+      "alt": "F Signature by Aishwaryam Punawale Pune residential towers exterior perspective",
+      "caption": "F Signature by Aishwaryam — Punawale, Pune West",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/f-signature-clubhouse.webp",
+      "alt": "F Signature by Aishwaryam Punawale clubhouse and swimming pool deck",
+      "caption": "Clubhouse & leisure amenities at F Signature by Aishwaryam",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/f-signature-interior.webp",
+      "alt": "F Signature by Aishwaryam Punawale 2 & 3 BHK apartment living space",
+      "caption": "2 & 3 BHK living & balcony layout",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/f-signature-podium.webp",
+      "alt": "F Signature by Aishwaryam Punawale landscaped greens and open podium",
+      "caption": "Open landscaped greens at F Signature by Aishwaryam",
+      "width": 1200,
+      "height": 800
+    }
+  ],
+  "location": {
+    "lat": 18.6248,
+    "lng": 73.7322,
+    "address": "F Signature by Aishwaryam, Punawale, Pune West, Pune, Maharashtra",
+    "googleMapsQuery": "F+Signature+by+Aishwaryam+Punawale+Pune+Maharashtra",
+    "nearbyLandmarks": [
+      {
+        "category": "Highway/Mall",
+        "name": "Mumbai–Pune Expressway (NH-48)",
+        "distance": "2.5 km",
+        "driveTime": "6 mins"
+      },
+      {
+        "category": "Highway/Mall",
+        "name": "18 Latitude Mall / Phoenix Mall Wakad",
+        "distance": "1.5 km",
+        "driveTime": "5 mins"
+      },
+      {
+        "category": "IT Park",
+        "name": "Rajiv Gandhi Infotech Park, Hinjewadi",
+        "distance": "6.5 km",
+        "driveTime": "15 mins"
+      },
+      {
+        "category": "School",
+        "name": "Adhira & Podar International School",
+        "distance": "1.2 km",
+        "driveTime": "4 mins"
+      },
+      {
+        "category": "Hospital",
+        "name": "Ojas Multispeciality Hospital",
+        "distance": "2.2 km",
+        "driveTime": "6 mins"
+      },
+      {
+        "category": "Airport",
+        "name": "Pune International Airport, Lohegaon",
+        "distance": "24.5 km",
+        "driveTime": "50 mins"
+      }
+    ]
+  },
+  "googleMapsReviewUrl": "https://www.google.com/maps/search/?api=1&query=F%20Signature%20by%20Aishwaryam%20Punawale%20Pune",
+  "faqs": [
+    {
+      "question": "What is the possession date of F Signature by Aishwaryam in Punawale?",
+      "answer": "F Signature by Aishwaryam is a new-launch project in Punawale with possession listed for Dec 2027."
+    },
+    {
+      "question": "Is F Signature by Aishwaryam RERA registered?",
+      "answer": "F Signature by Aishwaryam is listed as RERA-approved; buyers should verify the exact MahaRERA certificate number directly on maharera.maharashtra.gov.in or request it from the builder desk."
+    },
+    {
+      "question": "What are the flat configurations and prices at F Signature by Aishwaryam?",
+      "answer": "F Signature by Aishwaryam offers 2 & 3 BHK apartments (732 – 937 sq.ft) priced in the range of ₹79.1 L – ₹1.02 Cr*."
+    },
+    {
+      "question": "Who is the developer of F Signature by Aishwaryam?",
+      "answer": "F Signature by Aishwaryam is developed by Aishwaryam Group."
+    },
+    {
+      "question": "How can I get the brochure and floor plans for F Signature by Aishwaryam?",
+      "answer": "Click 'Send Enquiry' on this page (no signup required) to request the official brochure, floor plans, and latest cost sheet for F Signature by Aishwaryam."
+    }
+  ]
+}

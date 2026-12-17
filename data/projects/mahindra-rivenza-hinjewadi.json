@@ -1,0 +1,213 @@
+{
+  "slug": "mahindra-rivenza-hinjewadi",
+  "isDummySample": false,
+  "name": "Mahindra Rivenza",
+  "builder": "Mahindra Lifespaces",
+  "locality": "Hinjewadi",
+  "localitySlug": "hinjewadi",
+  "microLocation": "Hinjewadi, Pune West",
+  "city": "Pune",
+  "startingPriceLakhs": 89,
+  "startingPriceDisplay": "₹89 Lakhs*",
+  "usp": "13.46-acre riverfront development with 9+ acres of open greens",
+  "badge": "New Launch",
+  "status": "New Launch",
+  "launchDate": "2026",
+  "launchDateISO": "2026-11-20",
+  "possessionDate": "Dec 2031",
+  "possessionYear": 2031,
+  "rera": {
+    "number": "PR1261012602102",
+    "portalUrl": "https://maharera.maharashtra.gov.in/",
+    "validTill": "Dec 2031",
+    "status": "MahaRERA Registered"
+  },
+  "totalLandArea": "13.46 Acres",
+  "totalTowers": "Multi-Tower High-Rise",
+  "totalUnits": 0,
+  "floors": "High-Rise Residential Towers",
+  "lastUpdated": "2026-12-07",
+  "geoSummary": "Mahindra Rivenza by Mahindra Lifespaces is a MahaRERA registered (PR1261012602102) new-launch residential project in Hinjewadi, Pune West. It offers 2, 3 & 4 BHK apartments (688 – 1,650 sq.ft) priced between ₹89 L – ₹2.23 Cr, with possession scheduled for Dec 2031.",
+  "overview": [
+    "Mahindra Rivenza is an active new-launch residential development in Hinjewadi, Pune West by Mahindra Lifespaces, offering thoughtfully designed 2, 3 & 4 BHK apartments priced from ₹89 Lakhs*.",
+    "Highlights include: 13.46-acre riverfront development with 9+ acres of open greens; Strategic location near Hinjawadi Phase 1 and Baner Annex; Temperature controlled pool, sports courts, and co-working lounges. Buyers can verify official phase approvals on the MahaRERA portal and request current cost sheets and floor plans directly through HomeHuntz."
+  ],
+  "highlights": [
+    "13.46-acre riverfront development with 9+ acres of open greens",
+    "Strategic location near Hinjawadi Phase 1 and Baner Annex",
+    "Temperature controlled pool, sports courts, and co-working lounges"
+  ],
+  "configurations": [
+    {
+      "bhkType": "2 BHK Apartment",
+      "bhkCount": 2,
+      "carpetAreaSqFt": "688 – 1,650 sq.ft",
+      "priceMinLakhs": 89,
+      "priceMaxLakhs": 131.43,
+      "priceDisplay": "₹89 L – ₹1.31 Cr*"
+    },
+    {
+      "bhkType": "3 BHK Apartment",
+      "bhkCount": 3,
+      "carpetAreaSqFt": "688 – 1,650 sq.ft",
+      "priceMinLakhs": 133.67,
+      "priceMaxLakhs": 173.87,
+      "priceDisplay": "₹1.34 Cr – ₹1.74 Cr*"
+    },
+    {
+      "bhkType": "4 BHK Apartment",
+      "bhkCount": 4,
+      "carpetAreaSqFt": "688 – 1,650 sq.ft",
+      "priceMinLakhs": 178.33,
+      "priceMaxLakhs": 223,
+      "priceDisplay": "₹1.78 Cr – ₹2.23 Cr*"
+    }
+  ],
+  "amenities": [
+    {
+      "category": "Sports",
+      "items": [
+        "Multi-purpose Court",
+        "Jogging Track",
+        "Outdoor Play Zone"
+      ]
+    },
+    {
+      "category": "Wellness",
+      "items": [
+        "Swimming Pool",
+        "Gymnasium",
+        "Yoga & Meditation Area"
+      ]
+    },
+    {
+      "category": "Kids",
+      "items": [
+        "Children's Play Area",
+        "Kids Pool",
+        "Indoor Games Room"
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        "24x7 Security",
+        "CCTV Surveillance",
+        "Access Controlled Lobbies"
+      ]
+    },
+    {
+      "category": "Green/Eco",
+      "items": [
+        "Landscaped Open Greens",
+        "Rainwater Harvesting",
+        "Solar Common Lighting"
+      ]
+    },
+    {
+      "category": "Clubhouse",
+      "items": [
+        "Resident Clubhouse",
+        "Multipurpose Lounge",
+        "Co-Working / Social Spaces"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/projects/mahindra-rivenza-exterior.webp",
+      "alt": "Mahindra Rivenza Hinjewadi Pune residential towers exterior perspective",
+      "caption": "Mahindra Rivenza — Hinjewadi, Pune West",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/mahindra-rivenza-clubhouse.webp",
+      "alt": "Mahindra Rivenza Hinjewadi clubhouse and swimming pool deck",
+      "caption": "Clubhouse & leisure amenities at Mahindra Rivenza",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/mahindra-rivenza-interior.webp",
+      "alt": "Mahindra Rivenza Hinjewadi 2, 3 & 4 BHK apartment living space",
+      "caption": "2, 3 & 4 BHK living & balcony layout",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/mahindra-rivenza-podium.webp",
+      "alt": "Mahindra Rivenza Hinjewadi landscaped greens and open podium",
+      "caption": "Open landscaped greens at Mahindra Rivenza",
+      "width": 1200,
+      "height": 800
+    }
+  ],
+  "location": {
+    "lat": 18.5913,
+    "lng": 73.7189,
+    "address": "Mahindra Rivenza, Hinjewadi, Pune West, Pune, Maharashtra",
+    "googleMapsQuery": "Mahindra+Rivenza+Hinjewadi+Pune+Maharashtra",
+    "nearbyLandmarks": [
+      {
+        "category": "IT Park",
+        "name": "Rajiv Gandhi Infotech Park (Hinjewadi)",
+        "distance": "1.5 km",
+        "driveTime": "5 mins"
+      },
+      {
+        "category": "Metro",
+        "name": "Hinjewadi Metro Line 3 Corridor",
+        "distance": "1.2 km",
+        "driveTime": "4 mins"
+      },
+      {
+        "category": "School",
+        "name": "Pawar Public School, Hinjewadi",
+        "distance": "2.2 km",
+        "driveTime": "7 mins"
+      },
+      {
+        "category": "Hospital",
+        "name": "Ruby Hall Clinic, Hinjewadi",
+        "distance": "3.2 km",
+        "driveTime": "9 mins"
+      },
+      {
+        "category": "Highway/Mall",
+        "name": "Xion Mall / Phoenix Mall of the Millennium",
+        "distance": "6.5 km",
+        "driveTime": "15 mins"
+      },
+      {
+        "category": "Airport",
+        "name": "Pune International Airport, Lohegaon",
+        "distance": "26.0 km",
+        "driveTime": "55 mins"
+      }
+    ]
+  },
+  "googleMapsReviewUrl": "https://www.google.com/maps/search/?api=1&query=Mahindra%20Rivenza%20Hinjewadi%20Pune",
+  "faqs": [
+    {
+      "question": "What is the possession date of Mahindra Rivenza in Hinjewadi?",
+      "answer": "Mahindra Rivenza is a new-launch project in Hinjewadi with possession listed for Dec 2031."
+    },
+    {
+      "question": "Is Mahindra Rivenza RERA registered?",
+      "answer": "Yes, Mahindra Rivenza carries MahaRERA registration number PR1261012602102. Verify exact phase certificates on maharera.maharashtra.gov.in before booking."
+    },
+    {
+      "question": "What are the flat configurations and prices at Mahindra Rivenza?",
+      "answer": "Mahindra Rivenza offers 2, 3 & 4 BHK apartments (688 – 1,650 sq.ft) priced in the range of ₹89 L – ₹2.23 Cr*."
+    },
+    {
+      "question": "Who is the developer of Mahindra Rivenza?",
+      "answer": "Mahindra Rivenza is developed by Mahindra Lifespaces."
+    },
+    {
+      "question": "How can I get the brochure and floor plans for Mahindra Rivenza?",
+      "answer": "Click 'Send Enquiry' on this page (no signup required) to request the official brochure, floor plans, and latest cost sheet for Mahindra Rivenza."
+    }
+  ]
+}

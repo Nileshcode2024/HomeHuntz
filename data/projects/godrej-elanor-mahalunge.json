@@ -1,0 +1,197 @@
+{
+  "slug": "godrej-elanor-mahalunge",
+  "isDummySample": false,
+  "name": "Godrej Elanor",
+  "builder": "Godrej Properties",
+  "locality": "Mahalunge",
+  "localitySlug": "mahalunge",
+  "microLocation": "Mahalunge, Pune West",
+  "city": "Pune",
+  "startingPriceLakhs": 174,
+  "startingPriceDisplay": "₹1.74 Cr*",
+  "usp": "Riverside living: the river, open sky, and waterfront set the tone",
+  "badge": "New Launch",
+  "status": "New Launch",
+  "launchDate": "2026",
+  "launchDateISO": "2026-11-28",
+  "possessionDate": "Sep 2031",
+  "possessionYear": 2031,
+  "rera": {
+    "number": "PR1260002602617",
+    "portalUrl": "https://maharera.maharashtra.gov.in/",
+    "validTill": "Sep 2031",
+    "status": "MahaRERA Registered"
+  },
+  "totalLandArea": "5 Acres",
+  "totalTowers": "Multi-Tower High-Rise",
+  "totalUnits": 0,
+  "floors": "High-Rise Residential Towers",
+  "lastUpdated": "2026-12-07",
+  "geoSummary": "Godrej Elanor by Godrej Properties is a MahaRERA registered (PR1260002602617) new-launch residential project in Mahalunge, Pune West. It offers 3 BHK apartments (1,270 – 1,320 sq.ft) priced between ₹1.74 Cr – ₹2.09 Cr, with possession scheduled for Sep 2031.",
+  "overview": [
+    "Godrej Elanor is an active new-launch residential development in Mahalunge, Pune West by Godrej Properties, offering thoughtfully designed 3 BHK apartments priced from ₹1.74 Cr*.",
+    "Highlights include: Riverside living: the river, open sky, and waterfront set the tone; Low-density living across 5 acres of wide-open space; Scenic setting with river on one side and hills on the other. Buyers can verify official phase approvals on the MahaRERA portal and request current cost sheets and floor plans directly through HomeHuntz."
+  ],
+  "highlights": [
+    "Riverside living: the river, open sky, and waterfront set the tone",
+    "Low-density living across 5 acres of wide-open space",
+    "Scenic setting with river on one side and hills on the other"
+  ],
+  "configurations": [
+    {
+      "bhkType": "3 BHK Apartment",
+      "bhkCount": 3,
+      "carpetAreaSqFt": "1,270 – 1,320 sq.ft",
+      "priceMinLakhs": 174,
+      "priceMaxLakhs": 209,
+      "priceDisplay": "₹1.74 Cr – ₹2.09 Cr*"
+    }
+  ],
+  "amenities": [
+    {
+      "category": "Sports",
+      "items": [
+        "Multi-purpose Court",
+        "Jogging Track",
+        "Outdoor Play Zone"
+      ]
+    },
+    {
+      "category": "Wellness",
+      "items": [
+        "Swimming Pool",
+        "Gymnasium",
+        "Yoga & Meditation Area"
+      ]
+    },
+    {
+      "category": "Kids",
+      "items": [
+        "Children's Play Area",
+        "Kids Pool",
+        "Indoor Games Room"
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        "24x7 Security",
+        "CCTV Surveillance",
+        "Access Controlled Lobbies"
+      ]
+    },
+    {
+      "category": "Green/Eco",
+      "items": [
+        "Landscaped Open Greens",
+        "Rainwater Harvesting",
+        "Solar Common Lighting"
+      ]
+    },
+    {
+      "category": "Clubhouse",
+      "items": [
+        "Resident Clubhouse",
+        "Multipurpose Lounge",
+        "Co-Working / Social Spaces"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/projects/godrej-elanor-exterior.webp",
+      "alt": "Godrej Elanor Mahalunge Pune residential towers exterior perspective",
+      "caption": "Godrej Elanor — Mahalunge, Pune West",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/godrej-elanor-clubhouse.webp",
+      "alt": "Godrej Elanor Mahalunge clubhouse and swimming pool deck",
+      "caption": "Clubhouse & leisure amenities at Godrej Elanor",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/godrej-elanor-interior.webp",
+      "alt": "Godrej Elanor Mahalunge 3 BHK apartment living space",
+      "caption": "3 BHK living & balcony layout",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/godrej-elanor-podium.webp",
+      "alt": "Godrej Elanor Mahalunge landscaped greens and open podium",
+      "caption": "Open landscaped greens at Godrej Elanor",
+      "width": 1200,
+      "height": 800
+    }
+  ],
+  "location": {
+    "lat": 18.5735,
+    "lng": 73.7512,
+    "address": "Godrej Elanor, Mahalunge, Pune West, Pune, Maharashtra",
+    "googleMapsQuery": "Godrej+Elanor+Mahalunge+Pune+Maharashtra",
+    "nearbyLandmarks": [
+      {
+        "category": "IT Park",
+        "name": "Balewadi High Street & Hinjewadi Phase 1",
+        "distance": "3.5 km",
+        "driveTime": "9 mins"
+      },
+      {
+        "category": "Metro",
+        "name": "Balewadi / Baner Metro Line 3 Station",
+        "distance": "2.8 km",
+        "driveTime": "8 mins"
+      },
+      {
+        "category": "School",
+        "name": "Global Indian International School / Orchid",
+        "distance": "2.9 km",
+        "driveTime": "8 mins"
+      },
+      {
+        "category": "Hospital",
+        "name": "Jupiter Hospital, Baner",
+        "distance": "4.6 km",
+        "driveTime": "12 mins"
+      },
+      {
+        "category": "Highway/Mall",
+        "name": "Mumbai–Pune Bypass (NH-48)",
+        "distance": "2.0 km",
+        "driveTime": "6 mins"
+      },
+      {
+        "category": "Airport",
+        "name": "Pune International Airport, Lohegaon",
+        "distance": "22.5 km",
+        "driveTime": "48 mins"
+      }
+    ]
+  },
+  "googleMapsReviewUrl": "https://www.google.com/maps/search/?api=1&query=Godrej%20Elanor%20Mahalunge%20Pune",
+  "faqs": [
+    {
+      "question": "What is the possession date of Godrej Elanor in Mahalunge?",
+      "answer": "Godrej Elanor is a new-launch project in Mahalunge with possession listed for Sep 2031."
+    },
+    {
+      "question": "Is Godrej Elanor RERA registered?",
+      "answer": "Yes, Godrej Elanor carries MahaRERA registration number PR1260002602617. Verify exact phase certificates on maharera.maharashtra.gov.in before booking."
+    },
+    {
+      "question": "What are the flat configurations and prices at Godrej Elanor?",
+      "answer": "Godrej Elanor offers 3 BHK apartments (1,270 – 1,320 sq.ft) priced in the range of ₹1.74 Cr – ₹2.09 Cr*."
+    },
+    {
+      "question": "Who is the developer of Godrej Elanor?",
+      "answer": "Godrej Elanor is developed by Godrej Properties."
+    },
+    {
+      "question": "How can I get the brochure and floor plans for Godrej Elanor?",
+      "answer": "Click 'Send Enquiry' on this page (no signup required) to request the official brochure, floor plans, and latest cost sheet for Godrej Elanor."
+    }
+  ]
+}

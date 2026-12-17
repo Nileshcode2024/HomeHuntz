@@ -1,0 +1,89 @@
+{
+  "_note": "Copy this file, rename to your-project-slug.json (without leading underscore), and replace all fields with real MahaRERA-verified project details.",
+  "slug": "example-project-slug-locality",
+  "isDummySample": false,
+  "name": "Project Name",
+  "builder": "Developer Name",
+  "builderExperience": "15+ Years",
+  "locality": "Hinjewadi",
+  "localitySlug": "hinjewadi",
+  "microLocation": "Phase 2, Hinjewadi",
+  "city": "Pune",
+  "startingPriceLakhs": 75,
+  "startingPriceDisplay": "₹75 Lakhs*",
+  "pricePerSqFt": "₹8,500 / sq.ft",
+  "usp": "One-line value proposition for homebuyers",
+  "badge": "New Launch",
+  "status": "New Launch",
+  "launchDate": "Dec 2026",
+  "launchDateISO": "2026-12-01",
+  "possessionDate": "Dec 2029",
+  "possessionYear": 2029,
+  "rera": {
+    "number": "P52100000000",
+    "portalUrl": "https://maharera.maharashtra.gov.in/",
+    "validTill": "31 Dec 2029",
+    "status": "Registered"
+  },
+  "totalLandArea": "4.0 Acres",
+  "totalTowers": "3 Towers",
+  "totalUnits": 400,
+  "floors": "2B + G + 22 Storeys",
+  "lastUpdated": "2026-12-01",
+  "geoSummary": "2-3 sentence factual summary naming project, builder, locality, configurations, price range, possession date, and MahaRERA number.",
+  "overview": [
+    "Paragraph 1 describing architecture, open spaces, and lifestyle.",
+    "Paragraph 2 describing connectivity and buyer value."
+  ],
+  "highlights": [
+    "Highlight 1",
+    "Highlight 2"
+  ],
+  "configurations": [
+    {
+      "bhkType": "2 BHK",
+      "bhkCount": 2,
+      "carpetAreaSqFt": "760 sq.ft",
+      "priceMinLakhs": 75,
+      "priceMaxLakhs": 84,
+      "priceDisplay": "₹75L – ₹84L*",
+      "availableUnits": 20,
+      "totalUnits": 200
+    }
+  ],
+  "amenities": [
+    { "category": "Sports", "items": ["Jogging Track", "Multi-purpose Court"] },
+    { "category": "Wellness", "items": ["Swimming Pool", "Gymnasium"] },
+    { "category": "Kids", "items": ["Kids Play Area", "Creche"] },
+    { "category": "Security", "items": ["24x7 Security", "CCTV"] },
+    { "category": "Green/Eco", "items": ["Rainwater Harvesting", "EV Charging"] },
+    { "category": "Clubhouse", "items": ["Clubhouse", "Co-Working Lounge"] }
+  ],
+  "images": [
+    {
+      "src": "/images/projects/westcrest-exterior.webp",
+      "alt": "Descriptive alt text for hero image",
+      "caption": "Project Elevation",
+      "width": 1200,
+      "height": 800
+    }
+  ],
+  "location": {
+    "lat": 18.5913,
+    "lng": 73.7189,
+    "address": "Full Project Address, Pune",
+    "googleMapsQuery": "Hinjewadi+Pune",
+    "nearbyLandmarks": [
+      { "category": "IT Park", "name": "IT Hub Name", "distance": "1.5 km", "driveTime": "5 mins" },
+      { "category": "Metro", "name": "Metro Station Name", "distance": "1.0 km", "driveTime": "3 mins" },
+      { "category": "School", "name": "School Name", "distance": "2.0 km", "driveTime": "6 mins" },
+      { "category": "Hospital", "name": "Hospital Name", "distance": "3.0 km", "driveTime": "8 mins" },
+      { "category": "Airport", "name": "Pune International Airport", "distance": "24 km", "driveTime": "50 mins" }
+    ]
+  },
+  "googlePlaceId": "",
+  "googleMapsReviewUrl": "https://www.google.com/maps/search/?api=1&query=Pune",
+  "faqs": [
+    { "question": "What is the possession date?", "answer": "Possession is scheduled for Dec 2029." }
+  ]
+}

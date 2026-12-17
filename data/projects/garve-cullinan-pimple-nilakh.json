@@ -1,0 +1,205 @@
+{
+  "slug": "garve-cullinan-pimple-nilakh",
+  "isDummySample": false,
+  "name": "Garve Cullinan",
+  "builder": "Garve Group",
+  "locality": "Pimple Nilakh",
+  "localitySlug": "pimple-nilakh",
+  "microLocation": "Pimple Nilakh, Pune West",
+  "city": "Pune",
+  "startingPriceLakhs": 215,
+  "startingPriceDisplay": "₹2.15 Cr*",
+  "usp": "Sun-aligned homes with cross-ventilation and expansive decks",
+  "badge": "New Launch",
+  "status": "New Launch",
+  "launchDate": "2026",
+  "launchDateISO": "2026-10-05",
+  "possessionDate": "Dec 2029",
+  "possessionYear": 2029,
+  "rera": {
+    "number": "Verify on MahaRERA",
+    "portalUrl": "https://maharera.maharashtra.gov.in/",
+    "validTill": "Dec 2029",
+    "status": "RERA Approved — Verify certificate ID on MahaRERA"
+  },
+  "totalLandArea": "Boutique Luxury Parcel",
+  "totalTowers": "Multi-Tower High-Rise",
+  "totalUnits": 0,
+  "floors": "High-Rise Residential Towers",
+  "lastUpdated": "2026-12-07",
+  "geoSummary": "Garve Cullinan by Garve Group is a listed as RERA-approved (verify exact certificate on MahaRERA) new-launch residential project in Pimple Nilakh, Pune West. It offers 3 & 4 BHK apartments (1,370 – 1,768 sq.ft) priced between ₹2.15 Cr – ₹2.77 Cr, with possession scheduled for Dec 2029.",
+  "overview": [
+    "Garve Cullinan is an active new-launch residential development in Pimple Nilakh, Pune West by Garve Group, offering thoughtfully designed 3 & 4 BHK apartments priced from ₹2.15 Cr*.",
+    "Highlights include: Sun-aligned homes with cross-ventilation and expansive decks; Over 35 curated lifestyle indulgences designed for luxury living; 4,000 sq.ft resort zone with pool, aqua lounge, and sun deck. Buyers can verify official phase approvals on the MahaRERA portal and request current cost sheets and floor plans directly through HomeHuntz."
+  ],
+  "highlights": [
+    "Sun-aligned homes with cross-ventilation and expansive decks",
+    "Over 35 curated lifestyle indulgences designed for luxury living",
+    "4,000 sq.ft resort zone with pool, aqua lounge, and sun deck"
+  ],
+  "configurations": [
+    {
+      "bhkType": "3 BHK Apartment",
+      "bhkCount": 3,
+      "carpetAreaSqFt": "1,370 – 1,768 sq.ft",
+      "priceMinLakhs": 215,
+      "priceMaxLakhs": 244.45,
+      "priceDisplay": "₹2.15 Cr – ₹2.44 Cr*"
+    },
+    {
+      "bhkType": "4 BHK Apartment",
+      "bhkCount": 4,
+      "carpetAreaSqFt": "1,370 – 1,768 sq.ft",
+      "priceMinLakhs": 246,
+      "priceMaxLakhs": 277,
+      "priceDisplay": "₹2.46 Cr – ₹2.77 Cr*"
+    }
+  ],
+  "amenities": [
+    {
+      "category": "Sports",
+      "items": [
+        "Multi-purpose Court",
+        "Jogging Track",
+        "Outdoor Play Zone"
+      ]
+    },
+    {
+      "category": "Wellness",
+      "items": [
+        "Swimming Pool",
+        "Gymnasium",
+        "Yoga & Meditation Area"
+      ]
+    },
+    {
+      "category": "Kids",
+      "items": [
+        "Children's Play Area",
+        "Kids Pool",
+        "Indoor Games Room"
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        "24x7 Security",
+        "CCTV Surveillance",
+        "Access Controlled Lobbies"
+      ]
+    },
+    {
+      "category": "Green/Eco",
+      "items": [
+        "Landscaped Open Greens",
+        "Rainwater Harvesting",
+        "Solar Common Lighting"
+      ]
+    },
+    {
+      "category": "Clubhouse",
+      "items": [
+        "Resident Clubhouse",
+        "Multipurpose Lounge",
+        "Co-Working / Social Spaces"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/projects/garve-cullinan-exterior.webp",
+      "alt": "Garve Cullinan Pimple Nilakh Pune residential towers exterior perspective",
+      "caption": "Garve Cullinan — Pimple Nilakh, Pune West",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/garve-cullinan-clubhouse.webp",
+      "alt": "Garve Cullinan Pimple Nilakh clubhouse and swimming pool deck",
+      "caption": "Clubhouse & leisure amenities at Garve Cullinan",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/garve-cullinan-interior.webp",
+      "alt": "Garve Cullinan Pimple Nilakh 3 & 4 BHK apartment living space",
+      "caption": "3 & 4 BHK living & balcony layout",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/garve-cullinan-podium.webp",
+      "alt": "Garve Cullinan Pimple Nilakh landscaped greens and open podium",
+      "caption": "Open landscaped greens at Garve Cullinan",
+      "width": 1200,
+      "height": 800
+    }
+  ],
+  "location": {
+    "lat": 18.5835,
+    "lng": 73.7885,
+    "address": "Garve Cullinan, Pimple Nilakh, Pune West, Pune, Maharashtra",
+    "googleMapsQuery": "Garve+Cullinan+Pimple+Nilakh+Pune+Maharashtra",
+    "nearbyLandmarks": [
+      {
+        "category": "Highway/Mall",
+        "name": "Westend Mall, Aundh",
+        "distance": "3.2 km",
+        "driveTime": "8 mins"
+      },
+      {
+        "category": "Hospital",
+        "name": "Jupiter Hospital, Baner",
+        "distance": "2.8 km",
+        "driveTime": "8 mins"
+      },
+      {
+        "category": "IT Park",
+        "name": "Balewadi High Street / Hinjewadi Ph 1",
+        "distance": "4.8 km",
+        "driveTime": "12 mins"
+      },
+      {
+        "category": "School",
+        "name": "DAV Public School, Aundh",
+        "distance": "3.5 km",
+        "driveTime": "9 mins"
+      },
+      {
+        "category": "Metro",
+        "name": "Wakad / Baner Metro Corridor",
+        "distance": "3.4 km",
+        "driveTime": "9 mins"
+      },
+      {
+        "category": "Airport",
+        "name": "Pune International Airport, Lohegaon",
+        "distance": "18.5 km",
+        "driveTime": "42 mins"
+      }
+    ]
+  },
+  "googleMapsReviewUrl": "https://www.google.com/maps/search/?api=1&query=Garve%20Cullinan%20Pimple%20Nilakh%20Pune",
+  "faqs": [
+    {
+      "question": "What is the possession date of Garve Cullinan in Pimple Nilakh?",
+      "answer": "Garve Cullinan is a new-launch project in Pimple Nilakh with possession listed for Dec 2029."
+    },
+    {
+      "question": "Is Garve Cullinan RERA registered?",
+      "answer": "Garve Cullinan is listed as RERA-approved; buyers should verify the exact MahaRERA certificate number directly on maharera.maharashtra.gov.in or request it from the builder desk."
+    },
+    {
+      "question": "What are the flat configurations and prices at Garve Cullinan?",
+      "answer": "Garve Cullinan offers 3 & 4 BHK apartments (1,370 – 1,768 sq.ft) priced in the range of ₹2.15 Cr – ₹2.77 Cr*."
+    },
+    {
+      "question": "Who is the developer of Garve Cullinan?",
+      "answer": "Garve Cullinan is developed by Garve Group."
+    },
+    {
+      "question": "How can I get the brochure and floor plans for Garve Cullinan?",
+      "answer": "Click 'Send Enquiry' on this page (no signup required) to request the official brochure, floor plans, and latest cost sheet for Garve Cullinan."
+    }
+  ]
+}

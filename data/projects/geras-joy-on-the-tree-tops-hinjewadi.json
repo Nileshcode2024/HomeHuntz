@@ -1,0 +1,205 @@
+{
+  "slug": "geras-joy-on-the-tree-tops-hinjewadi",
+  "isDummySample": false,
+  "name": "Geras Joy on The Tree Tops",
+  "builder": "Gera Developments",
+  "locality": "Hinjewadi",
+  "localitySlug": "hinjewadi",
+  "microLocation": "Hinjewadi, Pune West",
+  "city": "Pune",
+  "startingPriceLakhs": 81.9,
+  "startingPriceDisplay": "₹81.90 Lakhs*",
+  "usp": "Pawar Public School is 1.5 km and Sant Tukaram Hospital is 3.6 km away",
+  "badge": "New Launch",
+  "status": "New Launch",
+  "launchDate": "2026",
+  "launchDateISO": "2026-10-25",
+  "possessionDate": "Mar 2030",
+  "possessionYear": 2030,
+  "rera": {
+    "number": "P52100077635",
+    "portalUrl": "https://maharera.maharashtra.gov.in/",
+    "validTill": "Mar 2030",
+    "status": "MahaRERA Registered"
+  },
+  "totalLandArea": "Township Parcel",
+  "totalTowers": "Multi-Tower High-Rise",
+  "totalUnits": 0,
+  "floors": "High-Rise Residential Towers",
+  "lastUpdated": "2026-12-07",
+  "geoSummary": "Geras Joy on The Tree Tops by Gera Developments is a MahaRERA registered (P52100077635) new-launch residential project in Hinjewadi, Pune West. It offers 2 & 3 BHK apartments (ChildCentric Homes (See floor plans)) priced between ₹81.9 L – ₹1.42 Cr, with possession scheduled for Mar 2030.",
+  "overview": [
+    "Geras Joy on The Tree Tops is an active new-launch residential development in Hinjewadi, Pune West by Gera Developments, offering thoughtfully designed 2 & 3 BHK apartments priced from ₹81.90 Lakhs*.",
+    "Highlights include: Pawar Public School is 1.5 km and Sant Tukaram Hospital is 3.6 km away; Embassy Tech Zone is 7.2 km and NH-48 is 9.9 km away; Xion Mall is 8.6 km and Pinewoods Golf Club is 8.1 km away. Buyers can verify official phase approvals on the MahaRERA portal and request current cost sheets and floor plans directly through HomeHuntz."
+  ],
+  "highlights": [
+    "Pawar Public School is 1.5 km and Sant Tukaram Hospital is 3.6 km away",
+    "Embassy Tech Zone is 7.2 km and NH-48 is 9.9 km away",
+    "Xion Mall is 8.6 km and Pinewoods Golf Club is 8.1 km away"
+  ],
+  "configurations": [
+    {
+      "bhkType": "2 BHK Apartment",
+      "bhkCount": 2,
+      "carpetAreaSqFt": "ChildCentric Homes (See floor plans)",
+      "priceMinLakhs": 81.9,
+      "priceMaxLakhs": 110.45,
+      "priceDisplay": "₹81.9 L – ₹1.1 Cr*"
+    },
+    {
+      "bhkType": "3 BHK Apartment",
+      "bhkCount": 3,
+      "carpetAreaSqFt": "ChildCentric Homes (See floor plans)",
+      "priceMinLakhs": 111.95,
+      "priceMaxLakhs": 142,
+      "priceDisplay": "₹1.12 Cr – ₹1.42 Cr*"
+    }
+  ],
+  "amenities": [
+    {
+      "category": "Sports",
+      "items": [
+        "Multi-purpose Court",
+        "Jogging Track",
+        "Outdoor Play Zone"
+      ]
+    },
+    {
+      "category": "Wellness",
+      "items": [
+        "Swimming Pool",
+        "Gymnasium",
+        "Yoga & Meditation Area"
+      ]
+    },
+    {
+      "category": "Kids",
+      "items": [
+        "Children's Play Area",
+        "Kids Pool",
+        "Indoor Games Room"
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        "24x7 Security",
+        "CCTV Surveillance",
+        "Access Controlled Lobbies"
+      ]
+    },
+    {
+      "category": "Green/Eco",
+      "items": [
+        "Landscaped Open Greens",
+        "Rainwater Harvesting",
+        "Solar Common Lighting"
+      ]
+    },
+    {
+      "category": "Clubhouse",
+      "items": [
+        "Resident Clubhouse",
+        "Multipurpose Lounge",
+        "Co-Working / Social Spaces"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/projects/geras-joy-exterior.webp",
+      "alt": "Geras Joy on The Tree Tops Hinjewadi Pune residential towers exterior perspective",
+      "caption": "Geras Joy on The Tree Tops — Hinjewadi, Pune West",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/geras-joy-clubhouse.webp",
+      "alt": "Geras Joy on The Tree Tops Hinjewadi clubhouse and swimming pool deck",
+      "caption": "Clubhouse & leisure amenities at Geras Joy on The Tree Tops",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/geras-joy-interior.webp",
+      "alt": "Geras Joy on The Tree Tops Hinjewadi 2 & 3 BHK apartment living space",
+      "caption": "2 & 3 BHK living & balcony layout",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/projects/geras-joy-podium.webp",
+      "alt": "Geras Joy on The Tree Tops Hinjewadi landscaped greens and open podium",
+      "caption": "Open landscaped greens at Geras Joy on The Tree Tops",
+      "width": 1200,
+      "height": 800
+    }
+  ],
+  "location": {
+    "lat": 18.5913,
+    "lng": 73.7189,
+    "address": "Geras Joy on The Tree Tops, Hinjewadi, Pune West, Pune, Maharashtra",
+    "googleMapsQuery": "Geras+Joy+on+The+Tree+Tops+Hinjewadi+Pune+Maharashtra",
+    "nearbyLandmarks": [
+      {
+        "category": "IT Park",
+        "name": "Rajiv Gandhi Infotech Park (Hinjewadi)",
+        "distance": "1.5 km",
+        "driveTime": "5 mins"
+      },
+      {
+        "category": "Metro",
+        "name": "Hinjewadi Metro Line 3 Corridor",
+        "distance": "1.2 km",
+        "driveTime": "4 mins"
+      },
+      {
+        "category": "School",
+        "name": "Pawar Public School, Hinjewadi",
+        "distance": "2.2 km",
+        "driveTime": "7 mins"
+      },
+      {
+        "category": "Hospital",
+        "name": "Ruby Hall Clinic, Hinjewadi",
+        "distance": "3.2 km",
+        "driveTime": "9 mins"
+      },
+      {
+        "category": "Highway/Mall",
+        "name": "Xion Mall / Phoenix Mall of the Millennium",
+        "distance": "6.5 km",
+        "driveTime": "15 mins"
+      },
+      {
+        "category": "Airport",
+        "name": "Pune International Airport, Lohegaon",
+        "distance": "26.0 km",
+        "driveTime": "55 mins"
+      }
+    ]
+  },
+  "googleMapsReviewUrl": "https://www.google.com/maps/search/?api=1&query=Geras%20Joy%20on%20The%20Tree%20Tops%20Hinjewadi%20Pune",
+  "faqs": [
+    {
+      "question": "What is the possession date of Geras Joy on The Tree Tops in Hinjewadi?",
+      "answer": "Geras Joy on The Tree Tops is a new-launch project in Hinjewadi with possession listed for Mar 2030."
+    },
+    {
+      "question": "Is Geras Joy on The Tree Tops RERA registered?",
+      "answer": "Yes, Geras Joy on The Tree Tops carries MahaRERA registration number P52100077635. Verify exact phase certificates on maharera.maharashtra.gov.in before booking."
+    },
+    {
+      "question": "What are the flat configurations and prices at Geras Joy on The Tree Tops?",
+      "answer": "Geras Joy on The Tree Tops offers 2 & 3 BHK apartments (ChildCentric Homes (See floor plans)) priced in the range of ₹81.9 L – ₹1.42 Cr*."
+    },
+    {
+      "question": "Who is the developer of Geras Joy on The Tree Tops?",
+      "answer": "Geras Joy on The Tree Tops is developed by Gera Developments."
+    },
+    {
+      "question": "How can I get the brochure and floor plans for Geras Joy on The Tree Tops?",
+      "answer": "Click 'Send Enquiry' on this page (no signup required) to request the official brochure, floor plans, and latest cost sheet for Geras Joy on The Tree Tops."
+    }
+  ]
+}
