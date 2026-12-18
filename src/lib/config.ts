@@ -1,14 +1,35 @@
+function resolveSiteUrl(): string {
+  const configured = (
+    process.env.SITE_URL ||
+    process.env.NEXT_PUBLIC_SITE_URL ||
+    ""
+  ).trim();
+  const hosted = (
+    process.env.URL ||
+    (process.env.VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+      : "") ||
+    (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "")
+  ).trim();
+
+  const isLocalConfigured = /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?/i.test(
+    configured
+  );
+
+  const chosen =
+    (configured && (!isLocalConfigured || !hosted) ? configured : hosted) ||
+    "https://homehuntz.in";
+
+  return chosen.replace(/\/+$/, "");
+}
+
 export const SITE_CONFIG = {
   name: "HomeHuntz",
   legalName: "HomeHuntz Pune Real Estate Discovery",
   tagline: "Discover Projects. Compare Locations. Find Your Future.",
   description:
     "Discover MahaRERA-registered new-launch, trending, under-construction, and ready-to-move residential projects across Pune — Hinjewadi, Mahalunge, Balewadi, Wakad, Baner, Punawale, Tathawade, and Ravet.",
-  url: (
-    process.env.SITE_URL ||
-    process.env.NEXT_PUBLIC_SITE_URL ||
-    "https://homehuntz.in"
-  ).replace(/\/+$/, ""),
+  url: resolveSiteUrl(),
   locale: "en-IN",
   country: "IN",
   city: "Pune",

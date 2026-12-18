@@ -3,16 +3,36 @@
 import { usePathname } from "next/navigation";
 import { MessageCircle } from "lucide-react";
 
+interface FloatingProjectSummary {
+  slug: string;
+  name: string;
+  locality: string;
+}
+
 export function FloatingWhatsApp({
   whatsappNumber,
+  projects = [],
+  siteUrl = "https://homehuntz.in",
 }: {
   whatsappNumber: string;
+  projects?: FloatingProjectSummary[];
+  siteUrl?: string;
 }) {
   const pathname = usePathname();
   const isProjectPage = pathname?.startsWith("/projects/");
+  const slug = isProjectPage
+    ? pathname.slice("/projects/".length).split("/")[0]
+    : "";
+  const activeProject = slug
+    ? projects.find((p) => p.slug === slug)
+    : undefined;
+
+  const message = activeProject
+    ? `Hey 👋\nPlease share the brochure details for *${activeProject.name}*, ${activeProject.locality}, Pune. 🏡✨\n\n🔗 ${siteUrl.replace(/\/+$/, "")}/projects/${activeProject.slug}`
+    : "Hi HomeHuntz, I'm exploring residential projects in Pune. Can you help me with floor plans and MahaRERA details?";
 
   const href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
-    "Hi HomeHuntz, I'm exploring residential projects in Pune. Can you help me with floor plans and MahaRERA details?"
+    message
   )}`;
 
   return (

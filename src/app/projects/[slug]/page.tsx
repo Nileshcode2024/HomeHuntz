@@ -35,6 +35,7 @@ import {
   ProjectEnquirySideCard,
 } from "@/components/ProjectEnquirySticky";
 import { ProjectStickyNavBar } from "@/components/ProjectStickyNavBar";
+import { ProjectShareButton } from "@/components/ProjectShareButton";
 import { JsonLd } from "@/components/JsonLd";
 import type { AmenityCategory, LandmarkDistance } from "@/lib/cms/types";
 
@@ -176,10 +177,18 @@ export default async function ProjectDetailPage({
                   MahaRERA: {project.rera.number}
                 </span>
               </div>
-              <span className="inline-flex items-center gap-1.5 text-xs text-[var(--color-muted)]">
-                <Clock className="h-3.5 w-3.5" aria-hidden="true" />
-                Last updated: {formatIsoDateReadable(project.lastUpdated)}
-              </span>
+              <div className="flex items-center gap-3">
+                <span className="inline-flex items-center gap-1.5 text-xs text-[var(--color-muted)]">
+                  <Clock className="h-3.5 w-3.5" aria-hidden="true" />
+                  Last updated: {formatIsoDateReadable(project.lastUpdated)}
+                </span>
+                <ProjectShareButton
+                  projectName={project.name}
+                  locality={project.locality}
+                  startingPriceDisplay={project.startingPriceDisplay}
+                  slug={project.slug}
+                />
+              </div>
             </div>
 
             <div>
@@ -791,6 +800,7 @@ export default async function ProjectDetailPage({
           <ProjectEnquirySideCard
             project={project}
             whatsappNumber={SITE_CONFIG.contact.whatsappNumber}
+            projectUrl={`${SITE_CONFIG.url}/projects/${project.slug}`}
           />
         </div>
       </div>

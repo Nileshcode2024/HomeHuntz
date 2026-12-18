@@ -17,9 +17,11 @@ import { useEnquiry } from "./EnquiryContext";
 export function ProjectEnquirySideCard({
   project,
   whatsappNumber,
+  projectUrl,
 }: {
   project: Project;
   whatsappNumber: string;
+  projectUrl?: string;
 }) {
   const { openEnquiry } = useEnquiry();
   const configs = project.configurations.map((c) => c.bhkType);
@@ -32,8 +34,16 @@ export function ProjectEnquirySideCard({
       ? project.floors
       : `${project.totalTowers} • ${project.floors}`;
 
+  const resolvedUrl =
+    projectUrl ||
+    (typeof window !== "undefined"
+      ? `${window.location.origin}/projects/${project.slug}`
+      : `https://homehuntz.in/projects/${project.slug}`);
+
+  const whatsappMessage = `Hey 👋\nPlease share the brochure details for *${project.name}*, ${project.locality}, Pune. 🏡✨\n\n🔗 ${resolvedUrl}`;
+
   const whatsappHref = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
-    `Hi HomeHuntz, please share the brochure, floor plans & price sheet for ${project.name} (${project.locality}, Pune).`
+    whatsappMessage
   )}`;
 
   return (

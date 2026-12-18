@@ -21,7 +21,13 @@ export function buildPageMetadata({
   noIndex?: boolean;
 }): Metadata {
   const url = absoluteUrl(path);
-  const imageUrl = ogImage.startsWith("http") ? ogImage : absoluteUrl(ogImage);
+  let imageUrl = ogImage.startsWith("http") ? ogImage : absoluteUrl(ogImage);
+  if (
+    imageUrl.startsWith("https://lh3.googleusercontent.com/d/") &&
+    !imageUrl.includes("=")
+  ) {
+    imageUrl = `${imageUrl}=w1200`;
+  }
 
   return {
     title,

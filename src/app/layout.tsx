@@ -93,6 +93,8 @@ export default async function RootLayout({
             <EnquiryModal whatsappNumber={SITE_CONFIG.contact.whatsappNumber} />
             <FloatingWhatsApp
               whatsappNumber={SITE_CONFIG.contact.whatsappNumber}
+              projects={headerProjects}
+              siteUrl={SITE_CONFIG.url}
             />
             <AnalyticsAndConsent ga4Id={SITE_CONFIG.analytics.ga4Id} />
           </EnquiryProvider>
