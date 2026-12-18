@@ -173,7 +173,7 @@ function registerProjectDriveEntries(
   }
 }
 
-const DRIVE_CACHE_TTL_MS = 10 * 60 * 1000;
+const DRIVE_CACHE_TTL_MS = 5 * 60 * 1000;
 const DRIVE_RETRY_TTL_MS = 15 * 1000;
 let cachedDrivePromise: {
   rootId: string;
@@ -217,12 +217,28 @@ export async function fetchDriveFolderImagesByProject(): Promise<
     const rootRes = await listPublicDriveFolder(rootId);
     if (!rootRes.ok) hadFailure = true;
 
-    const topFolders = rootRes.entries.filter((entry) => entry.isFolder);
+    let topFolders = rootRes.entries.filter((entry) => entry.isFolder);
     if (topFolders.length === 0) {
       if (lastSuccessfulDriveMap?.rootId === rootId) {
         return lastSuccessfulDriveMap.map;
       }
       return result;
+    }
+
+    // If root is the parent "HomeHuntz" folder containing a "Pune" folder, descend into "Pune"
+    const puneRoot =
+      topFolders.length === 1 &&
+      topFolders[0].title.trim().toLowerCase() === "pune"
+        ? topFolders[0]
+        : topFolders.find((f) => f.title.trim().toLowerCase() === "pune");
+
+    if (puneRoot && !topFolders.some((f) => f.title.includes("_"))) {
+      const puneRes = await listPublicDriveFolder(puneRoot.id);
+      if (!puneRes.ok) hadFailure = true;
+      const puneFolders = puneRes.entries.filter((entry) => entry.isFolder);
+      if (puneFolders.length > 0) {
+        topFolders = puneFolders;
+      }
     }
 
     await Promise.all(
